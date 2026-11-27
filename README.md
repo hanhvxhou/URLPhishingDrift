@@ -94,9 +94,15 @@ replay buffer 5,000 URLs, RACL-URL buffers 2,500 + 2,500, distillation weight 1,
   community feed history (<https://github.com/openphish/public_feed>). Please follow the terms of the
   original sources.
 * **Benign URLs:** Tranco list (<https://tranco-list.eu>) and Common Crawl (<https://commoncrawl.org>).
-* **Released with this repository** (`release/`): for every URL, its source identifier, quarter, label
-  and split assignment, and the generated adversarial sets, so that the exact benchmark can be rebuilt
-  from the public sources.
+* **Released with this repository** (`release/`):
+  * `benchmark.csv.gz` - all 395,210 normalised URLs with registrable domain (`etld1`), quarter, label
+    (1 = phishing), split (`train`, `val`, `heldout`, `locked_heldout`, `locked_seen`) and the
+    near-duplicate flag used for the strict subsets;
+  * `ext_openphish.csv.gz` - the external OpenPhish evaluation set (32,000 URLs, 2024Q4-2026Q3);
+  * `adv_*.csv.gz` - the fixed transfer-adversarial sets (main, strong, locked, OpenPhish);
+  * `audit_jpcert.txt` and `SHA256SUMS` (check with `sha256sum -c SHA256SUMS`).
+* **Results:** `results/` holds the summary tables, per-seed matrices and figures behind every table and
+  figure of the paper (model checkpoints are not included).
 
 ## Audit
 

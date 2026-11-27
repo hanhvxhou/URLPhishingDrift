@@ -37,6 +37,28 @@ def test_attacks():
     print("OK attacks (F1-F6, MIX, IDN, IP, ung vien khac nhau)")
 
 
+def test_racl_parts_noise():
+    from run_e3 import UrlReservoir, racl_parts
+    assert racl_parts("RACL") == (True, True, True, None)
+    assert racl_parts("RACLnB") == (True, False, True, None)
+    assert racl_parts("RACL-F3") == (True, True, True, "F3")
+    rng = np.random.default_rng(0)
+    url = "https://examplebank.com/login?id=1"
+    outs = [A.generic_noise(url, rng) for _ in range(50)]
+    outs = [o for o in outs if o]
+    assert len(outs) > 40
+    for o in outs:
+        host = o.split("/")[2]
+        assert host.endswith(".com") and "xn--" not in host       # khong doi TLD, khong homoglyph
+    r = UrlReservoir(10, 0)
+    r.add([f"u{i}" for i in range(100)])
+    assert len(r.items) == 10
+    # U8 bo ho: khong bao gio sinh ho bi bo
+    for _ in range(50):
+        assert "F4" not in A.random_chain(rng, 3, [f for f in A.FAMILIES if f != "F4"])
+    print("OK RACL (ten chinh sach, nhieu ky tu khong doi TLD/IDN, buffer, bo ho)")
+
+
 def test_reservoir():
     r = Reservoir(100, 0)
     r.add(range(1000), [i % 2 for i in range(1000)])
@@ -116,6 +138,7 @@ def test_resume_mid_run():
 if __name__ == "__main__":
     test_attacks()
     test_reservoir()
+    test_racl_parts_noise()
     if "--quick" not in sys.argv:
         test_end_to_end()
     test_resume_mid_run()
