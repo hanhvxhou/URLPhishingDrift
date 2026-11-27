@@ -1,0 +1,25 @@
+task,seeds,candidates,sur_seed_mean,sur_rand_mean,sur_transfer_mean,keywords
+W0,500,112070,0.72,0.739,0.667,amazon account support rakuten rmsnidloginfwdi com
+2020Q3,500,109025,0.831,0.843,0.724,amazon account support rakuten rmsnidloginfwdi com
+2020Q4,500,108785,0.868,0.891,0.786,amazon rakuten support account com smbc
+2021Q1,500,106736,0.876,0.898,0.79,amazon rakuten smbc account support update
+2021Q2,500,110237,0.844,0.857,0.696,amazon rakuten smbc account card support
+2021Q3,500,109353,0.879,0.888,0.737,amazon smbc rakuten account card support
+2021Q4,500,109625,0.873,0.874,0.714,amazon smbc rakuten card jcb account
+2022Q1,500,109438,0.912,0.894,0.742,amazon smbc rakuten card jcb account
+2022Q2,500,109361,0.917,0.911,0.774,amazon smbc rakuten card jcb account
+2022Q3,500,109169,0.924,0.914,0.771,amazon smbc rakuten jcb card eki
+2022Q4,500,110286,0.871,0.88,0.718,amazon smbc rakuten eki jcb card
+2023Q1,500,109521,0.844,0.856,0.665,amazon smbc rakuten eki jcb card
+2023Q2,500,109016,0.868,0.859,0.672,amazon eki smbc rakuten jcb card
+2023Q3,500,109837,0.807,0.823,0.635,amazon eki smbc rakuten jcb card
+2023Q4,500,109590,0.769,0.803,0.611,amazon smbc eki rakuten jcb card
+2024Q1,500,109754,0.81,0.819,0.604,amazon smbc eki rakuten jcb pub
+2024Q2,500,109232,0.784,0.805,0.628,amazon smbc eki rakuten japan jcb
+2024Q3,500,109298,0.757,0.775,0.555,amazon smbc eki rakuten japan pub
+2024Q4,500,109979,0.769,0.795,0.584,amazon smbc eki rakuten japan pub
+2025Q1,500,111370,0.863,0.856,0.693,amazon smbc eki rakuten japan pub
+2025Q2,500,108847,0.813,0.823,0.628,amazon smbc eki rakuten japan card
+2025Q3,500,110784,0.842,0.858,0.694,smbc amazon eki rakuten card japan
+2025Q4,500,110125,0.894,0.887,0.726,smbc amazon eki rakuten card japan
+2026Q1,500,112383,0.794,0.822,0.632,smbc amazon eki rakuten japan card

@@ -1,0 +1,4 @@
+model,policy,step,task,n_fit,update_sec,gpu_peak_mb,replay_buffer,adv_buffer
+xgb,U1,1,2020Q3,10012,0.29,,0,0
+xgb,U1,2,2020Q4,14621,0.3,,0,0
+xgb,U1,3,2021Q1,18592,0.201,,0,0

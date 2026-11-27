@@ -1,0 +1,63 @@
+% Table 2: E1 - frozen detectors under three protocols (TPR@1% / AUC, mean over seeds)
+\begin{tabular}{lcccc}
+\toprule
+Detector & Random split (P0) & Domain-disjoint (P1) & Temporal, in-time (P2) & Temporal, future (P2) \\
+\midrule
+Formal-7 & 4.8 / 0.734 & 4.8 / 0.741 & 7.8 / 0.765 & 2.6 / 0.701 \\
+XGBoost & 69.2 / 0.952 & 65.9 / 0.946 & 75.5 / 0.960 & 48.0 / 0.860 \\
+CNN--BiLSTM & 89.1 / 0.989 & 85.0 / 0.985 & 49.7 / 0.940 & 25.7 / 0.851 \\
+DistilBERT & 91.3 / 0.992 & 85.1 / 0.989 & 75.4 / 0.983 & 57.0 / 0.933 \\
+\bottomrule
+\end{tabular}
+
+% Table 3: E3/E4 - worst-case AUC, mean over seeds; dBWT with 95% bootstrap CI
+\begin{tabular}{llcccccc}
+\toprule
+Detector & Policy & AUT & AUT$_{adv}$ & BWT & Robust-BWT & $\Delta$BWT [95\% CI] & RF$-$F \\
+\midrule
+XGBoost & Frozen (U0) & 0.861 & 0.749 & +0.000 & +0.000 & -- & +0.000 \\
+XGBoost & Cumulative retrain (U1) & 0.924 & 0.733 & -0.001 & -0.043 & -0.042 [-0.062, -0.024] & +0.049 \\
+CNN--BiLSTM & Frozen (U0) & 0.857 & 0.688 & +0.000 & +0.000 & -- & +0.000 \\
+CNN--BiLSTM & Cumulative retrain (U1) & 0.974 & 0.838 & +0.003 & -0.013 & -0.016 [-0.030, -0.002] & +0.030 \\
+CNN--BiLSTM & Fine-tune (U3) & 0.958 & 0.766 & -0.017 & -0.105 & -0.088 [-0.120, -0.057] & +0.121 \\
+CNN--BiLSTM & Replay (U4) & 0.965 & 0.780 & -0.003 & -0.034 & -0.031 [-0.053, -0.010] & +0.058 \\
+CNN--BiLSTM & EWC (U5) & 0.956 & 0.767 & -0.014 & -0.082 & -0.067 [-0.097, -0.039] & +0.100 \\
+CNN--BiLSTM & Adversarial FT (U8) & 0.961 & 0.880 & -0.013 & -0.030 & -0.017 [-0.029, -0.005] & +0.035 \\
+CNN--BiLSTM & RACL-URL & 0.958 & 0.855 & -0.006 & +0.007 & +0.013 [+0.001, +0.022] & +0.013 \\
+CNN--BiLSTM & RACL-URL w/o distill. & 0.966 & 0.891 & -0.006 & -0.009 & -0.003 [-0.012, +0.005] & +0.021 \\
+DistilBERT & Frozen (U0) & 0.937 & 0.896 & +0.000 & +0.000 & -- & +0.000 \\
+DistilBERT & Cumulative retrain (U1) & 0.983 & 0.896 & +0.000 & -0.017 & -0.018 [-0.029, -0.007] & +0.029 \\
+DistilBERT & Fine-tune (U3) & 0.982 & 0.871 & -0.009 & -0.056 & -0.047 [-0.072, -0.021] & +0.066 \\
+DistilBERT & Replay (U4) & 0.983 & 0.885 & -0.004 & -0.033 & -0.028 [-0.052, -0.006] & +0.045 \\
+DistilBERT & EWC (U5) & 0.981 & 0.884 & -0.008 & -0.066 & -0.058 [-0.080, -0.034] & +0.072 \\
+DistilBERT & Adversarial FT (U8) & 0.982 & 0.955 & -0.007 & -0.011 & -0.004 [-0.008, -0.000] & +0.008 \\
+DistilBERT & RACL-URL & 0.983 & 0.958 & -0.004 & -0.003 & +0.001 [-0.002, +0.004] & +0.004 \\
+DistilBERT & RACL-URL w/o distill. & 0.983 & 0.958 & -0.005 & -0.006 & -0.002 [-0.005, +0.002] & +0.006 \\
+\bottomrule
+\end{tabular}
+
+% Table 6: locked quarters 2026Q2-Q3, final models, threshold from 2026Q1 validation
+\begin{tabular}{llccccc}
+\toprule
+Detector & Policy & AUC & AUC$_{adv}^{worst}$ & TPR@1\% & TPR@1\%$_{adv}^{worst}$ & FPR \\
+\midrule
+XGBoost & Frozen (U0) & 0.866 & 0.758 & 0.375 & 0.151 & 2.6\% \\
+XGBoost & Cumulative retrain (U1) & 0.944 & 0.810 & 0.586 & 0.162 & 1.6\% \\
+CNN--BiLSTM & Frozen (U0) & 0.849 & 0.723 & 0.182 & 0.071 & 1.1\% \\
+CNN--BiLSTM & Cumulative retrain (U1) & 0.988 & 0.917 & 0.842 & 0.434 & 1.2\% \\
+CNN--BiLSTM & Fine-tune (U3) & 0.974 & 0.817 & 0.729 & 0.184 & 1.2\% \\
+CNN--BiLSTM & Replay (U4) & 0.982 & 0.865 & 0.783 & 0.282 & 1.1\% \\
+CNN--BiLSTM & EWC (U5) & 0.974 & 0.839 & 0.677 & 0.172 & 0.8\% \\
+CNN--BiLSTM & Adversarial FT (U8) & 0.982 & 0.948 & 0.791 & 0.584 & 0.9\% \\
+CNN--BiLSTM & RACL-URL & 0.982 & 0.946 & 0.771 & 0.521 & 1.0\% \\
+CNN--BiLSTM & RACL-URL w/o distill. & 0.985 & 0.955 & 0.824 & 0.647 & 1.2\% \\
+DistilBERT & Frozen (U0) & 0.963 & 0.924 & 0.573 & 0.329 & 0.8\% \\
+DistilBERT & Cumulative retrain (U1) & 0.992 & 0.948 & 0.919 & 0.616 & 3.2\% \\
+DistilBERT & Fine-tune (U3) & 0.993 & 0.929 & 0.927 & 0.479 & 2.1\% \\
+DistilBERT & Replay (U4) & 0.993 & 0.932 & 0.921 & 0.491 & 2.1\% \\
+DistilBERT & EWC (U5) & 0.992 & 0.923 & 0.898 & 0.432 & 1.5\% \\
+DistilBERT & Adversarial FT (U8) & 0.994 & 0.986 & 0.934 & 0.869 & 2.3\% \\
+DistilBERT & RACL-URL & 0.994 & 0.986 & 0.938 & 0.875 & 2.6\% \\
+DistilBERT & RACL-URL w/o distill. & 0.994 & 0.986 & 0.933 & 0.864 & 2.2\% \\
+\bottomrule
+\end{tabular}

@@ -1,0 +1,58 @@
+[20:18:34] nap 395,210 dong tu D:\job\pycharm\URLPhishingDrift\data\processed\jpcert.csv.gz
+[20:18:35] tinh dac trung formal7: (395210, 7) (0s)
+[20:18:43] tinh dac trung lexical: (395210, 40) (9s)
+[20:18:44] == P2 | formal7 | seed 0 | train 14,621 (phish 7,445) val 2,077
+[20:18:44]   formal7 val AUC=0.7860
+[20:18:44]    xong P2_formal7_s0.csv.gz (0s)
+[20:18:46] == P2 | xgb | seed 0 | train 14,621 (phish 7,445) val 2,077
+[20:18:46]   xgb best_iter=198 val AUC=0.9575
+[20:18:47]    xong P2_xgb_s0.csv.gz (1s)
+[20:18:47] == P2 | cnn | seed 0 | train 14,621 (phish 7,445) val 2,077
+[20:18:48]   cnn ep1/6 loss=0.6597 val AUC=0.8690 (1s)
+[20:18:49]   cnn ep2/6 loss=0.4002 val AUC=0.9371 (1s)
+[20:18:49]   cnn ep3/6 loss=0.2641 val AUC=0.9590 (1s)
+[20:18:50]   cnn ep4/6 loss=0.1966 val AUC=0.9681 (1s)
+[20:18:50]   cnn ep5/6 loss=0.1652 val AUC=0.9727 (1s)
+[20:18:51]   cnn ep6/6 loss=0.1489 val AUC=0.9733 (1s)
+[20:18:53]    xong P2_cnn_s0.csv.gz (6s)
+[20:18:53] == P2 | bert | seed 0 | train 14,621 (phish 7,445) val 2,077
+[20:19:09]   bert ep1/2 loss=0.2448 val AUC=0.9900 (12s)
+[20:19:21]   bert ep2/2 loss=0.0906 val AUC=0.9916 (12s)
+[20:19:41]    xong P2_bert_s0.csv.gz (48s)
+[20:19:41] == P2 | formal7 | seed 1 | train 14,621 (phish 7,445) val 2,077
+[20:19:41]   formal7 val AUC=0.7860
+[20:19:42]    xong P2_formal7_s1.csv.gz (0s)
+[20:19:42] == P2 | xgb | seed 1 | train 14,621 (phish 7,445) val 2,077
+[20:19:42]   xgb best_iter=167 val AUC=0.9571
+[20:19:42]    xong P2_xgb_s1.csv.gz (1s)
+[20:19:42] == P2 | cnn | seed 1 | train 14,621 (phish 7,445) val 2,077
+[20:19:43]   cnn ep1/6 loss=0.6653 val AUC=0.8621 (1s)
+[20:19:43]   cnn ep2/6 loss=0.4010 val AUC=0.9392 (1s)
+[20:19:44]   cnn ep3/6 loss=0.2698 val AUC=0.9615 (1s)
+[20:19:44]   cnn ep4/6 loss=0.1990 val AUC=0.9739 (1s)
+[20:19:45]   cnn ep5/6 loss=0.1582 val AUC=0.9776 (1s)
+[20:19:45]   cnn ep6/6 loss=0.1376 val AUC=0.9782 (1s)
+[20:19:47]    xong P2_cnn_s1.csv.gz (5s)
+[20:19:47] == P2 | bert | seed 1 | train 14,621 (phish 7,445) val 2,077
+[20:20:03]   bert ep1/2 loss=0.2495 val AUC=0.9884 (12s)
+[20:20:14]   bert ep2/2 loss=0.0929 val AUC=0.9914 (12s)
+[20:20:33]    xong P2_bert_s1.csv.gz (46s)
+[20:20:34] == P2 | formal7 | seed 2 | train 14,621 (phish 7,445) val 2,077
+[20:20:34]   formal7 val AUC=0.7860
+[20:20:34]    xong P2_formal7_s2.csv.gz (0s)
+[20:20:34] == P2 | xgb | seed 2 | train 14,621 (phish 7,445) val 2,077
+[20:20:34]   xgb best_iter=185 val AUC=0.9575
+[20:20:35]    xong P2_xgb_s2.csv.gz (1s)
+[20:20:35] == P2 | cnn | seed 2 | train 14,621 (phish 7,445) val 2,077
+[20:20:35]   cnn ep1/6 loss=0.6622 val AUC=0.8647 (1s)
+[20:20:36]   cnn ep2/6 loss=0.3982 val AUC=0.9339 (1s)
+[20:20:36]   cnn ep3/6 loss=0.2774 val AUC=0.9524 (1s)
+[20:20:37]   cnn ep4/6 loss=0.2365 val AUC=0.9648 (1s)
+[20:20:37]   cnn ep5/6 loss=0.1774 val AUC=0.9706 (1s)
+[20:20:38]   cnn ep6/6 loss=0.1541 val AUC=0.9714 (1s)
+[20:20:40]    xong P2_cnn_s2.csv.gz (5s)
+[20:20:40] == P2 | bert | seed 2 | train 14,621 (phish 7,445) val 2,077
+[20:20:55]   bert ep1/2 loss=0.2487 val AUC=0.9902 (12s)
+[20:21:07]   bert ep2/2 loss=0.0863 val AUC=0.9923 (12s)
+[20:21:25]    xong P2_bert_s2.csv.gz (46s)
+[20:21:26] HOAN TAT

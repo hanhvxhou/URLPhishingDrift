@@ -1,0 +1,1542 @@
+2026-11-08 07:54:29,539 INFO s05_normalize: Nap PhishStats ...
+2026-11-08 07:54:29,564 INFO s05_normalize: Phan phoi score PhishStats:
+count    3002.000000
+mean        4.982555
+std         2.893174
+min         0.000692
+5%          0.445124
+10%         0.974570
+25%         2.428794
+50%         4.963093
+75%         7.514838
+90%         8.995929
+max         9.998631
+2026-11-08 07:54:29,598 INFO s05_normalize:   chuan hoa: 3002 -> 3002 URL hop le
+2026-11-08 07:54:29,602 INFO s05_normalize:   loai trung phishing: 3001 -> 2784
+2026-11-08 07:54:29,603 INFO s05_normalize: Nap JPCERT/CC ...
+2026-11-08 07:54:29,630 INFO s05_normalize:   chuan hoa: 500 -> 500 URL hop le
+2026-11-08 07:54:29,630 INFO s05_normalize:   loai trung phishing: 500 -> 98
+2026-11-08 07:54:29,630 INFO s05_normalize: Nap benign (Common Crawl) ...
+2026-11-08 07:54:29,955 INFO s05_normalize:   chuan hoa: 5427 -> 5427 URL hop le
+2026-11-08 07:54:29,955 INFO s05_normalize:   loai trung benign: 5427 -> 4387
+2026-11-08 07:54:29,955 INFO s05_normalize:   loc benign (host): 4387 -> 4386
+2026-11-08 07:54:29,955 INFO s05_normalize: [main] gop 2784 phishing + 4386 benign
+2026-11-08 07:54:29,964 INFO s05_normalize:   tran 20 URL/eTLD+1/quy: 7170 -> 7170
+2026-11-08 07:54:30,107 INFO s05_normalize: [main] -> C:\Users\Admin\AppData\Local\Temp\tmpbx_ikhcl\processed\main.csv.gz (7170 dong)
+quarter    label  n_url  n_etld1  n_heldout  n_locked
+ 2020Q1   benign    196      145         31         0
+ 2020Q1 phishing    125      107         27         0
+ 2020Q2   benign    196      149         31         0
+ 2020Q2 phishing    117      109         18         0
+ 2020Q3   benign    193      143         28         0
+ 2020Q3 phishing     84       79         14         0
+ 2020Q4   benign    188      145         26         0
+ 2020Q4 phishing    114      101         28         0
+ 2021Q1   benign    181      138         23         0
+ 2021Q1 phishing    118      103         20         0
+ 2021Q2   benign    183      147         23         0
+ 2021Q2 phishing    102       90         16         0
+ 2021Q3   benign    181      138         28         0
+ 2021Q3 phishing    119      104         23         0
+ 2021Q4   benign    179      132         27         0
+ 2021Q4 phishing    111       96         22         0
+ 2022Q1   benign    167      131         17         0
+ 2022Q1 phishing    113       96         21         0
+ 2022Q2   benign    172      133         29         0
+ 2022Q2 phishing    109      100         26         0
+ 2022Q3   benign    168      133         27         0
+ 2022Q3 phishing    100       90         17         0
+ 2022Q4   benign    165      121         25         0
+ 2022Q4 phishing     98       92         14         0
+ 2023Q1   benign    177      134         31         0
+ 2023Q1 phishing     87       79         12         0
+ 2023Q2   benign    162      122         26         0
+ 2023Q2 phishing    105       93         22         0
+ 2023Q3   benign    164      132         24         0
+ 2023Q3 phishing    124      108         22         0
+ 2023Q4   benign    155      124         32         0
+ 2023Q4 phishing     91       77         14         0
+ 2024Q1   benign    149      118         27         0
+ 2024Q1 phishing    101       88         30         0
+ 2024Q2   benign    158      126         14         0
+ 2024Q2 phishing    108       97         14         0
+ 2024Q3   benign    149      117         17         0
+ 2024Q3 phishing    116      104         17         0
+ 2024Q4   benign    152      121         33         0
+ 2024Q4 phishing     91       80         16         0
+ 2025Q1   benign    141      108         16         0
+ 2025Q1 phishing     77       72         14         0
+ 2025Q2   benign    138      111         17         0
+ 2025Q2 phishing     90       85         12         0
+ 2025Q3   benign    138      114         20         0
+ 2025Q3 phishing    100       88         17         0
+ 2025Q4   benign    141      119         16         0
+ 2025Q4 phishing     98       90         19         0
+ 2026Q1   benign    132      108         19         0
+ 2026Q1 phishing     79       71         17         0
+ 2026Q2   benign    131      102          0       131
+ 2026Q2 phishing    102       86          0       102
+ 2026Q3   benign    130      106          0       130
+ 2026Q3 phishing    105       96          0       105
+2026-11-08 07:54:30,107 WARNING s05_normalize: [main] 54 (quy, nhan) duoi 5.000 URL - can nhac gop theo nua nam:
+quarter    label  n_url
+ 2020Q1   benign    196
+ 2020Q1 phishing    125
+ 2020Q2   benign    196
+ 2020Q2 phishing    117
+ 2020Q3   benign    193
+ 2020Q3 phishing     84
+ 2020Q4   benign    188
+ 2020Q4 phishing    114
+ 2021Q1   benign    181
+ 2021Q1 phishing    118
+ 2021Q2   benign    183
+ 2021Q2 phishing    102
+ 2021Q3   benign    181
+ 2021Q3 phishing    119
+ 2021Q4   benign    179
+ 2021Q4 phishing    111
+ 2022Q1   benign    167
+ 2022Q1 phishing    113
+ 2022Q2   benign    172
+ 2022Q2 phishing    109
+ 2022Q3   benign    168
+ 2022Q3 phishing    100
+ 2022Q4   benign    165
+ 2022Q4 phishing     98
+ 2023Q1   benign    177
+ 2023Q1 phishing     87
+ 2023Q2   benign    162
+ 2023Q2 phishing    105
+ 2023Q3   benign    164
+ 2023Q3 phishing    124
+ 2023Q4   benign    155
+ 2023Q4 phishing     91
+ 2024Q1   benign    149
+ 2024Q1 phishing    101
+ 2024Q2   benign    158
+ 2024Q2 phishing    108
+ 2024Q3   benign    149
+ 2024Q3 phishing    116
+ 2024Q4   benign    152
+ 2024Q4 phishing     91
+ 2025Q1   benign    141
+ 2025Q1 phishing     77
+ 2025Q2   benign    138
+ 2025Q2 phishing     90
+ 2025Q3   benign    138
+ 2025Q3 phishing    100
+ 2025Q4   benign    141
+ 2025Q4 phishing     98
+ 2026Q1   benign    132
+ 2026Q1 phishing     79
+ 2026Q2   benign    131
+ 2026Q2 phishing    102
+ 2026Q3   benign    130
+ 2026Q3 phishing    105
+2026-11-08 07:54:30,107 INFO s05_normalize: [jpcert] gop 98 phishing + 4386 benign
+2026-11-08 07:54:30,112 INFO s05_normalize:   tran 20 URL/eTLD+1/quy: 4484 -> 4484
+2026-11-08 07:54:30,201 INFO s05_normalize: [jpcert] -> C:\Users\Admin\AppData\Local\Temp\tmpbx_ikhcl\processed\jpcert.csv.gz (4484 dong)
+quarter    label  n_url  n_etld1  n_heldout  n_locked
+ 2020Q1   benign    196      145         31         0
+ 2020Q1 phishing     25       25          3         0
+ 2020Q2   benign    196      149         31         0
+ 2020Q2 phishing     24       24          1         0
+ 2020Q3   benign    193      143         28         0
+ 2020Q3 phishing     11       11          4         0
+ 2020Q4   benign    188      145         26         0
+ 2021Q1   benign    181      138         23         0
+ 2021Q1 phishing      8        8          2         0
+ 2021Q2   benign    183      147         23         0
+ 2021Q2 phishing      9        9          1         0
+ 2021Q3   benign    181      138         28         0
+ 2021Q3 phishing      2        2          1         0
+ 2021Q4   benign    179      132         27         0
+ 2022Q1   benign    167      131         17         0
+ 2022Q1 phishing      7        7          2         0
+ 2022Q2   benign    172      133         29         0
+ 2022Q2 phishing      4        4          0         0
+ 2022Q3   benign    168      133         27         0
+ 2022Q3 phishing      2        2          0         0
+ 2022Q4   benign    165      121         25         0
+ 2023Q1   benign    177      134         31         0
+ 2023Q1 phishing      2        2          0         0
+ 2023Q2   benign    162      122         26         0
+ 2023Q3   benign    164      132         24         0
+ 2023Q3 phishing      3        3          0         0
+ 2023Q4   benign    155      124         32         0
+ 2024Q1   benign    149      118         27         0
+ 2024Q2   benign    158      126         14         0
+ 2024Q3   benign    149      117         17         0
+ 2024Q4   benign    152      121         33         0
+ 2025Q1   benign    141      108         16         0
+ 2025Q1 phishing      1        1          1         0
+ 2025Q2   benign    138      111         17         0
+ 2025Q3   benign    138      114         20         0
+ 2025Q4   benign    141      119         16         0
+ 2026Q1   benign    132      108         19         0
+ 2026Q2   benign    131      102          0       131
+ 2026Q3   benign    130      106          0       130
+2026-11-08 07:54:30,201 WARNING s05_normalize: [jpcert] 39 (quy, nhan) duoi 5.000 URL - can nhac gop theo nua nam:
+quarter    label  n_url
+ 2020Q1   benign    196
+ 2020Q1 phishing     25
+ 2020Q2   benign    196
+ 2020Q2 phishing     24
+ 2020Q3   benign    193
+ 2020Q3 phishing     11
+ 2020Q4   benign    188
+ 2021Q1   benign    181
+ 2021Q1 phishing      8
+ 2021Q2   benign    183
+ 2021Q2 phishing      9
+ 2021Q3   benign    181
+ 2021Q3 phishing      2
+ 2021Q4   benign    179
+ 2022Q1   benign    167
+ 2022Q1 phishing      7
+ 2022Q2   benign    172
+ 2022Q2 phishing      4
+ 2022Q3   benign    168
+ 2022Q3 phishing      2
+ 2022Q4   benign    165
+ 2023Q1   benign    177
+ 2023Q1 phishing      2
+ 2023Q2   benign    162
+ 2023Q3   benign    164
+ 2023Q3 phishing      3
+ 2023Q4   benign    155
+ 2024Q1   benign    149
+ 2024Q2   benign    158
+ 2024Q3   benign    149
+ 2024Q4   benign    152
+ 2025Q1   benign    141
+ 2025Q1 phishing      1
+ 2025Q2   benign    138
+ 2025Q3   benign    138
+ 2025Q4   benign    141
+ 2026Q1   benign    132
+ 2026Q2   benign    131
+ 2026Q3   benign    130
+2026-11-08 07:59:54,411 INFO s05_normalize: Nap PhishStats ...
+2026-11-08 07:59:54,433 INFO s05_normalize: Phan phoi score PhishStats:
+count    3002.000000
+mean        4.982555
+std         2.893174
+min         0.000692
+5%          0.445124
+10%         0.974570
+25%         2.428794
+50%         4.963093
+75%         7.514838
+90%         8.995929
+max         9.998631
+2026-11-08 07:59:54,466 INFO s05_normalize:   chuan hoa: 3002 -> 3002 URL hop le
+2026-11-08 07:59:54,470 INFO s05_normalize:   loai trung phishing: 3001 -> 2784
+2026-11-08 07:59:54,470 INFO s05_normalize: Nap JPCERT/CC ...
+2026-11-08 07:59:54,496 INFO s05_normalize:   chuan hoa: 500 -> 500 URL hop le
+2026-11-08 07:59:54,496 INFO s05_normalize:   loai trung phishing: 500 -> 98
+2026-11-08 07:59:54,496 INFO s05_normalize: Nap benign (Common Crawl) ...
+2026-11-08 07:59:54,817 INFO s05_normalize:   chuan hoa: 5427 -> 5427 URL hop le
+2026-11-08 07:59:54,817 INFO s05_normalize:   loai trung benign: 5427 -> 4387
+2026-11-08 07:59:54,817 INFO s05_normalize:   loc benign (host): 4387 -> 4386
+2026-11-08 07:59:54,817 INFO s05_normalize: [main] gop 2784 phishing + 4386 benign
+2026-11-08 07:59:54,829 INFO s05_normalize:   tran 20 URL/eTLD+1/quy: 7170 -> 7170
+2026-11-08 07:59:54,955 INFO s05_normalize: [main] -> C:\Users\Admin\AppData\Local\Temp\tmpit6bc7ot\processed\main.csv.gz (7170 dong)
+quarter    label  n_url  n_etld1  n_heldout  n_locked
+ 2020Q1   benign    196      145         31         0
+ 2020Q1 phishing    125      107         27         0
+ 2020Q2   benign    196      149         31         0
+ 2020Q2 phishing    117      109         18         0
+ 2020Q3   benign    193      143         28         0
+ 2020Q3 phishing     84       79         14         0
+ 2020Q4   benign    188      145         26         0
+ 2020Q4 phishing    114      101         28         0
+ 2021Q1   benign    181      138         23         0
+ 2021Q1 phishing    118      103         20         0
+ 2021Q2   benign    183      147         23         0
+ 2021Q2 phishing    102       90         16         0
+ 2021Q3   benign    181      138         28         0
+ 2021Q3 phishing    119      104         23         0
+ 2021Q4   benign    179      132         27         0
+ 2021Q4 phishing    111       96         22         0
+ 2022Q1   benign    167      131         17         0
+ 2022Q1 phishing    113       96         21         0
+ 2022Q2   benign    172      133         29         0
+ 2022Q2 phishing    109      100         26         0
+ 2022Q3   benign    168      133         27         0
+ 2022Q3 phishing    100       90         17         0
+ 2022Q4   benign    165      121         25         0
+ 2022Q4 phishing     98       92         14         0
+ 2023Q1   benign    177      134         31         0
+ 2023Q1 phishing     87       79         12         0
+ 2023Q2   benign    162      122         26         0
+ 2023Q2 phishing    105       93         22         0
+ 2023Q3   benign    164      132         24         0
+ 2023Q3 phishing    124      108         22         0
+ 2023Q4   benign    155      124         32         0
+ 2023Q4 phishing     91       77         14         0
+ 2024Q1   benign    149      118         27         0
+ 2024Q1 phishing    101       88         30         0
+ 2024Q2   benign    158      126         14         0
+ 2024Q2 phishing    108       97         14         0
+ 2024Q3   benign    149      117         17         0
+ 2024Q3 phishing    116      104         17         0
+ 2024Q4   benign    152      121         33         0
+ 2024Q4 phishing     91       80         16         0
+ 2025Q1   benign    141      108         16         0
+ 2025Q1 phishing     77       72         14         0
+ 2025Q2   benign    138      111         17         0
+ 2025Q2 phishing     90       85         12         0
+ 2025Q3   benign    138      114         20         0
+ 2025Q3 phishing    100       88         17         0
+ 2025Q4   benign    141      119         16         0
+ 2025Q4 phishing     98       90         19         0
+ 2026Q1   benign    132      108         19         0
+ 2026Q1 phishing     79       71         17         0
+ 2026Q2   benign    131      102          0       131
+ 2026Q2 phishing    102       86          0       102
+ 2026Q3   benign    130      106          0       130
+ 2026Q3 phishing    105       96          0       105
+2026-11-08 07:59:54,955 WARNING s05_normalize: [main] 54 (quy, nhan) duoi 5.000 URL - can nhac gop theo nua nam:
+quarter    label  n_url
+ 2020Q1   benign    196
+ 2020Q1 phishing    125
+ 2020Q2   benign    196
+ 2020Q2 phishing    117
+ 2020Q3   benign    193
+ 2020Q3 phishing     84
+ 2020Q4   benign    188
+ 2020Q4 phishing    114
+ 2021Q1   benign    181
+ 2021Q1 phishing    118
+ 2021Q2   benign    183
+ 2021Q2 phishing    102
+ 2021Q3   benign    181
+ 2021Q3 phishing    119
+ 2021Q4   benign    179
+ 2021Q4 phishing    111
+ 2022Q1   benign    167
+ 2022Q1 phishing    113
+ 2022Q2   benign    172
+ 2022Q2 phishing    109
+ 2022Q3   benign    168
+ 2022Q3 phishing    100
+ 2022Q4   benign    165
+ 2022Q4 phishing     98
+ 2023Q1   benign    177
+ 2023Q1 phishing     87
+ 2023Q2   benign    162
+ 2023Q2 phishing    105
+ 2023Q3   benign    164
+ 2023Q3 phishing    124
+ 2023Q4   benign    155
+ 2023Q4 phishing     91
+ 2024Q1   benign    149
+ 2024Q1 phishing    101
+ 2024Q2   benign    158
+ 2024Q2 phishing    108
+ 2024Q3   benign    149
+ 2024Q3 phishing    116
+ 2024Q4   benign    152
+ 2024Q4 phishing     91
+ 2025Q1   benign    141
+ 2025Q1 phishing     77
+ 2025Q2   benign    138
+ 2025Q2 phishing     90
+ 2025Q3   benign    138
+ 2025Q3 phishing    100
+ 2025Q4   benign    141
+ 2025Q4 phishing     98
+ 2026Q1   benign    132
+ 2026Q1 phishing     79
+ 2026Q2   benign    131
+ 2026Q2 phishing    102
+ 2026Q3   benign    130
+ 2026Q3 phishing    105
+2026-11-08 07:59:54,955 INFO s05_normalize: [jpcert] gop 98 phishing + 4386 benign
+2026-11-08 07:59:54,955 INFO s05_normalize:   tran 20 URL/eTLD+1/quy: 4484 -> 4484
+2026-11-08 07:59:55,058 INFO s05_normalize: [jpcert] -> C:\Users\Admin\AppData\Local\Temp\tmpit6bc7ot\processed\jpcert.csv.gz (4484 dong)
+quarter    label  n_url  n_etld1  n_heldout  n_locked
+ 2020Q1   benign    196      145         31         0
+ 2020Q1 phishing     25       25          3         0
+ 2020Q2   benign    196      149         31         0
+ 2020Q2 phishing     24       24          1         0
+ 2020Q3   benign    193      143         28         0
+ 2020Q3 phishing     11       11          4         0
+ 2020Q4   benign    188      145         26         0
+ 2021Q1   benign    181      138         23         0
+ 2021Q1 phishing      8        8          2         0
+ 2021Q2   benign    183      147         23         0
+ 2021Q2 phishing      9        9          1         0
+ 2021Q3   benign    181      138         28         0
+ 2021Q3 phishing      2        2          1         0
+ 2021Q4   benign    179      132         27         0
+ 2022Q1   benign    167      131         17         0
+ 2022Q1 phishing      7        7          2         0
+ 2022Q2   benign    172      133         29         0
+ 2022Q2 phishing      4        4          0         0
+ 2022Q3   benign    168      133         27         0
+ 2022Q3 phishing      2        2          0         0
+ 2022Q4   benign    165      121         25         0
+ 2023Q1   benign    177      134         31         0
+ 2023Q1 phishing      2        2          0         0
+ 2023Q2   benign    162      122         26         0
+ 2023Q3   benign    164      132         24         0
+ 2023Q3 phishing      3        3          0         0
+ 2023Q4   benign    155      124         32         0
+ 2024Q1   benign    149      118         27         0
+ 2024Q2   benign    158      126         14         0
+ 2024Q3   benign    149      117         17         0
+ 2024Q4   benign    152      121         33         0
+ 2025Q1   benign    141      108         16         0
+ 2025Q1 phishing      1        1          1         0
+ 2025Q2   benign    138      111         17         0
+ 2025Q3   benign    138      114         20         0
+ 2025Q4   benign    141      119         16         0
+ 2026Q1   benign    132      108         19         0
+ 2026Q2   benign    131      102          0       131
+ 2026Q3   benign    130      106          0       130
+2026-11-08 07:59:55,058 WARNING s05_normalize: [jpcert] 39 (quy, nhan) duoi 5.000 URL - can nhac gop theo nua nam:
+quarter    label  n_url
+ 2020Q1   benign    196
+ 2020Q1 phishing     25
+ 2020Q2   benign    196
+ 2020Q2 phishing     24
+ 2020Q3   benign    193
+ 2020Q3 phishing     11
+ 2020Q4   benign    188
+ 2021Q1   benign    181
+ 2021Q1 phishing      8
+ 2021Q2   benign    183
+ 2021Q2 phishing      9
+ 2021Q3   benign    181
+ 2021Q3 phishing      2
+ 2021Q4   benign    179
+ 2022Q1   benign    167
+ 2022Q1 phishing      7
+ 2022Q2   benign    172
+ 2022Q2 phishing      4
+ 2022Q3   benign    168
+ 2022Q3 phishing      2
+ 2022Q4   benign    165
+ 2023Q1   benign    177
+ 2023Q1 phishing      2
+ 2023Q2   benign    162
+ 2023Q3   benign    164
+ 2023Q3 phishing      3
+ 2023Q4   benign    155
+ 2024Q1   benign    149
+ 2024Q2   benign    158
+ 2024Q3   benign    149
+ 2024Q4   benign    152
+ 2025Q1   benign    141
+ 2025Q1 phishing      1
+ 2025Q2   benign    138
+ 2025Q3   benign    138
+ 2025Q4   benign    141
+ 2026Q1   benign    132
+ 2026Q2   benign    131
+ 2026Q3   benign    130
+2026-11-08 09:23:43,070 INFO s05_normalize: Nap PhishStats ...
+2026-11-08 09:23:43,104 INFO s05_normalize: Phan phoi score PhishStats:
+count    3002.000000
+mean        4.982555
+std         2.893174
+min         0.000692
+5%          0.445124
+10%         0.974570
+25%         2.428794
+50%         4.963093
+75%         7.514838
+90%         8.995929
+max         9.998631
+2026-11-08 09:23:43,136 INFO s05_normalize:   chuan hoa: 3002 -> 3002 URL hop le
+2026-11-08 09:23:43,140 INFO s05_normalize:   loai trung phishing: 3001 -> 2784
+2026-11-08 09:23:43,140 INFO s05_normalize: Nap JPCERT/CC ...
+2026-11-08 09:23:43,173 INFO s05_normalize:   chuan hoa: 500 -> 500 URL hop le
+2026-11-08 09:23:43,173 INFO s05_normalize:   loai trung phishing: 500 -> 98
+2026-11-08 09:23:43,173 INFO s05_normalize: Nap benign (Common Crawl) ...
+2026-11-08 09:23:43,479 INFO s05_normalize:   chuan hoa: 5427 -> 5427 URL hop le
+2026-11-08 09:23:43,479 INFO s05_normalize:   loai trung benign: 5427 -> 4387
+2026-11-08 09:23:43,479 INFO s05_normalize:   loc benign (host): 4387 -> 4386
+2026-11-08 09:23:43,479 INFO s05_normalize: [main] gop 2784 phishing + 4386 benign
+2026-11-08 09:23:43,479 INFO s05_normalize:   tran 20 URL/eTLD+1/quy: 7170 -> 7170
+2026-11-08 09:23:43,589 INFO s05_normalize: [main] -> C:\Users\Admin\AppData\Local\Temp\tmp9_rx0nrc\processed\main.csv.gz (7170 dong)
+quarter    label  n_url  n_etld1  n_heldout  n_locked
+ 2020Q1   benign    196      145         31         0
+ 2020Q1 phishing    125      107         27         0
+ 2020Q2   benign    196      149         31         0
+ 2020Q2 phishing    117      109         18         0
+ 2020Q3   benign    193      143         28         0
+ 2020Q3 phishing     84       79         14         0
+ 2020Q4   benign    188      145         26         0
+ 2020Q4 phishing    114      101         28         0
+ 2021Q1   benign    181      138         23         0
+ 2021Q1 phishing    118      103         20         0
+ 2021Q2   benign    183      147         23         0
+ 2021Q2 phishing    102       90         16         0
+ 2021Q3   benign    181      138         28         0
+ 2021Q3 phishing    119      104         23         0
+ 2021Q4   benign    179      132         27         0
+ 2021Q4 phishing    111       96         22         0
+ 2022Q1   benign    167      131         17         0
+ 2022Q1 phishing    113       96         21         0
+ 2022Q2   benign    172      133         29         0
+ 2022Q2 phishing    109      100         26         0
+ 2022Q3   benign    168      133         27         0
+ 2022Q3 phishing    100       90         17         0
+ 2022Q4   benign    165      121         25         0
+ 2022Q4 phishing     98       92         14         0
+ 2023Q1   benign    177      134         31         0
+ 2023Q1 phishing     87       79         12         0
+ 2023Q2   benign    162      122         26         0
+ 2023Q2 phishing    105       93         22         0
+ 2023Q3   benign    164      132         24         0
+ 2023Q3 phishing    124      108         22         0
+ 2023Q4   benign    155      124         32         0
+ 2023Q4 phishing     91       77         14         0
+ 2024Q1   benign    149      118         27         0
+ 2024Q1 phishing    101       88         30         0
+ 2024Q2   benign    158      126         14         0
+ 2024Q2 phishing    108       97         14         0
+ 2024Q3   benign    149      117         17         0
+ 2024Q3 phishing    116      104         17         0
+ 2024Q4   benign    152      121         33         0
+ 2024Q4 phishing     91       80         16         0
+ 2025Q1   benign    141      108         16         0
+ 2025Q1 phishing     77       72         14         0
+ 2025Q2   benign    138      111         17         0
+ 2025Q2 phishing     90       85         12         0
+ 2025Q3   benign    138      114         20         0
+ 2025Q3 phishing    100       88         17         0
+ 2025Q4   benign    141      119         16         0
+ 2025Q4 phishing     98       90         19         0
+ 2026Q1   benign    132      108         19         0
+ 2026Q1 phishing     79       71         17         0
+ 2026Q2   benign    131      102          0       131
+ 2026Q2 phishing    102       86          0       102
+ 2026Q3   benign    130      106          0       130
+ 2026Q3 phishing    105       96          0       105
+2026-11-08 09:23:43,589 WARNING s05_normalize: [main] 54 (quy, nhan) duoi 5.000 URL - can nhac gop theo nua nam:
+quarter    label  n_url
+ 2020Q1   benign    196
+ 2020Q1 phishing    125
+ 2020Q2   benign    196
+ 2020Q2 phishing    117
+ 2020Q3   benign    193
+ 2020Q3 phishing     84
+ 2020Q4   benign    188
+ 2020Q4 phishing    114
+ 2021Q1   benign    181
+ 2021Q1 phishing    118
+ 2021Q2   benign    183
+ 2021Q2 phishing    102
+ 2021Q3   benign    181
+ 2021Q3 phishing    119
+ 2021Q4   benign    179
+ 2021Q4 phishing    111
+ 2022Q1   benign    167
+ 2022Q1 phishing    113
+ 2022Q2   benign    172
+ 2022Q2 phishing    109
+ 2022Q3   benign    168
+ 2022Q3 phishing    100
+ 2022Q4   benign    165
+ 2022Q4 phishing     98
+ 2023Q1   benign    177
+ 2023Q1 phishing     87
+ 2023Q2   benign    162
+ 2023Q2 phishing    105
+ 2023Q3   benign    164
+ 2023Q3 phishing    124
+ 2023Q4   benign    155
+ 2023Q4 phishing     91
+ 2024Q1   benign    149
+ 2024Q1 phishing    101
+ 2024Q2   benign    158
+ 2024Q2 phishing    108
+ 2024Q3   benign    149
+ 2024Q3 phishing    116
+ 2024Q4   benign    152
+ 2024Q4 phishing     91
+ 2025Q1   benign    141
+ 2025Q1 phishing     77
+ 2025Q2   benign    138
+ 2025Q2 phishing     90
+ 2025Q3   benign    138
+ 2025Q3 phishing    100
+ 2025Q4   benign    141
+ 2025Q4 phishing     98
+ 2026Q1   benign    132
+ 2026Q1 phishing     79
+ 2026Q2   benign    131
+ 2026Q2 phishing    102
+ 2026Q3   benign    130
+ 2026Q3 phishing    105
+2026-11-08 09:23:43,589 INFO s05_normalize: [jpcert] gop 98 phishing + 4386 benign
+2026-11-08 09:23:43,605 INFO s05_normalize:   tran 20 URL/eTLD+1/quy: 4484 -> 4484
+2026-11-08 09:23:43,693 INFO s05_normalize: [jpcert] -> C:\Users\Admin\AppData\Local\Temp\tmp9_rx0nrc\processed\jpcert.csv.gz (4484 dong)
+quarter    label  n_url  n_etld1  n_heldout  n_locked
+ 2020Q1   benign    196      145         31         0
+ 2020Q1 phishing     25       25          3         0
+ 2020Q2   benign    196      149         31         0
+ 2020Q2 phishing     24       24          1         0
+ 2020Q3   benign    193      143         28         0
+ 2020Q3 phishing     11       11          4         0
+ 2020Q4   benign    188      145         26         0
+ 2021Q1   benign    181      138         23         0
+ 2021Q1 phishing      8        8          2         0
+ 2021Q2   benign    183      147         23         0
+ 2021Q2 phishing      9        9          1         0
+ 2021Q3   benign    181      138         28         0
+ 2021Q3 phishing      2        2          1         0
+ 2021Q4   benign    179      132         27         0
+ 2022Q1   benign    167      131         17         0
+ 2022Q1 phishing      7        7          2         0
+ 2022Q2   benign    172      133         29         0
+ 2022Q2 phishing      4        4          0         0
+ 2022Q3   benign    168      133         27         0
+ 2022Q3 phishing      2        2          0         0
+ 2022Q4   benign    165      121         25         0
+ 2023Q1   benign    177      134         31         0
+ 2023Q1 phishing      2        2          0         0
+ 2023Q2   benign    162      122         26         0
+ 2023Q3   benign    164      132         24         0
+ 2023Q3 phishing      3        3          0         0
+ 2023Q4   benign    155      124         32         0
+ 2024Q1   benign    149      118         27         0
+ 2024Q2   benign    158      126         14         0
+ 2024Q3   benign    149      117         17         0
+ 2024Q4   benign    152      121         33         0
+ 2025Q1   benign    141      108         16         0
+ 2025Q1 phishing      1        1          1         0
+ 2025Q2   benign    138      111         17         0
+ 2025Q3   benign    138      114         20         0
+ 2025Q4   benign    141      119         16         0
+ 2026Q1   benign    132      108         19         0
+ 2026Q2   benign    131      102          0       131
+ 2026Q3   benign    130      106          0       130
+2026-11-08 09:23:43,694 WARNING s05_normalize: [jpcert] 39 (quy, nhan) duoi 5.000 URL - can nhac gop theo nua nam:
+quarter    label  n_url
+ 2020Q1   benign    196
+ 2020Q1 phishing     25
+ 2020Q2   benign    196
+ 2020Q2 phishing     24
+ 2020Q3   benign    193
+ 2020Q3 phishing     11
+ 2020Q4   benign    188
+ 2021Q1   benign    181
+ 2021Q1 phishing      8
+ 2021Q2   benign    183
+ 2021Q2 phishing      9
+ 2021Q3   benign    181
+ 2021Q3 phishing      2
+ 2021Q4   benign    179
+ 2022Q1   benign    167
+ 2022Q1 phishing      7
+ 2022Q2   benign    172
+ 2022Q2 phishing      4
+ 2022Q3   benign    168
+ 2022Q3 phishing      2
+ 2022Q4   benign    165
+ 2023Q1   benign    177
+ 2023Q1 phishing      2
+ 2023Q2   benign    162
+ 2023Q3   benign    164
+ 2023Q3 phishing      3
+ 2023Q4   benign    155
+ 2024Q1   benign    149
+ 2024Q2   benign    158
+ 2024Q3   benign    149
+ 2024Q4   benign    152
+ 2025Q1   benign    141
+ 2025Q1 phishing      1
+ 2025Q2   benign    138
+ 2025Q3   benign    138
+ 2025Q4   benign    141
+ 2026Q1   benign    132
+ 2026Q2   benign    131
+ 2026Q3   benign    130
+2026-11-08 09:36:53,083 INFO s05_normalize: Nap PhishStats ...
+2026-11-08 09:36:53,123 INFO s05_normalize: Phan phoi score PhishStats:
+count    3002.000000
+mean        4.982555
+std         2.893174
+min         0.000692
+5%          0.445124
+10%         0.974570
+25%         2.428794
+50%         4.963093
+75%         7.514838
+90%         8.995929
+max         9.998631
+2026-11-08 09:36:53,147 INFO s05_normalize:   chuan hoa: 3002 -> 3002 URL hop le
+2026-11-08 09:36:53,147 INFO s05_normalize:   loai trung phishing: 3001 -> 2784
+2026-11-08 09:36:53,147 INFO s05_normalize: Nap JPCERT/CC ...
+2026-11-08 09:36:53,180 INFO s05_normalize:   chuan hoa: 500 -> 500 URL hop le
+2026-11-08 09:36:53,180 INFO s05_normalize:   loai trung phishing: 500 -> 98
+2026-11-08 09:36:53,180 INFO s05_normalize: Nap benign (Common Crawl) ...
+2026-11-08 09:36:53,511 INFO s05_normalize:   chuan hoa: 5427 -> 5427 URL hop le
+2026-11-08 09:36:53,514 INFO s05_normalize:   loai trung benign: 5427 -> 4387
+2026-11-08 09:36:53,514 INFO s05_normalize:   loc benign (host): 4387 -> 4386
+2026-11-08 09:36:53,514 INFO s05_normalize: [main] gop 2784 phishing + 4386 benign
+2026-11-08 09:36:53,519 INFO s05_normalize:   tran 20 URL/eTLD+1/quy: 7170 -> 7170
+2026-11-08 09:36:53,633 INFO s05_normalize: [main] -> C:\Users\Admin\AppData\Local\Temp\tmpwouvaeen\processed\main.csv.gz (7170 dong)
+quarter    label  n_url  n_etld1  n_heldout  n_locked
+ 2020Q1   benign    196      145         31         0
+ 2020Q1 phishing    125      107         27         0
+ 2020Q2   benign    196      149         31         0
+ 2020Q2 phishing    117      109         18         0
+ 2020Q3   benign    193      143         28         0
+ 2020Q3 phishing     84       79         14         0
+ 2020Q4   benign    188      145         26         0
+ 2020Q4 phishing    114      101         28         0
+ 2021Q1   benign    181      138         23         0
+ 2021Q1 phishing    118      103         20         0
+ 2021Q2   benign    183      147         23         0
+ 2021Q2 phishing    102       90         16         0
+ 2021Q3   benign    181      138         28         0
+ 2021Q3 phishing    119      104         23         0
+ 2021Q4   benign    179      132         27         0
+ 2021Q4 phishing    111       96         22         0
+ 2022Q1   benign    167      131         17         0
+ 2022Q1 phishing    113       96         21         0
+ 2022Q2   benign    172      133         29         0
+ 2022Q2 phishing    109      100         26         0
+ 2022Q3   benign    168      133         27         0
+ 2022Q3 phishing    100       90         17         0
+ 2022Q4   benign    165      121         25         0
+ 2022Q4 phishing     98       92         14         0
+ 2023Q1   benign    177      134         31         0
+ 2023Q1 phishing     87       79         12         0
+ 2023Q2   benign    162      122         26         0
+ 2023Q2 phishing    105       93         22         0
+ 2023Q3   benign    164      132         24         0
+ 2023Q3 phishing    124      108         22         0
+ 2023Q4   benign    155      124         32         0
+ 2023Q4 phishing     91       77         14         0
+ 2024Q1   benign    149      118         27         0
+ 2024Q1 phishing    101       88         30         0
+ 2024Q2   benign    158      126         14         0
+ 2024Q2 phishing    108       97         14         0
+ 2024Q3   benign    149      117         17         0
+ 2024Q3 phishing    116      104         17         0
+ 2024Q4   benign    152      121         33         0
+ 2024Q4 phishing     91       80         16         0
+ 2025Q1   benign    141      108         16         0
+ 2025Q1 phishing     77       72         14         0
+ 2025Q2   benign    138      111         17         0
+ 2025Q2 phishing     90       85         12         0
+ 2025Q3   benign    138      114         20         0
+ 2025Q3 phishing    100       88         17         0
+ 2025Q4   benign    141      119         16         0
+ 2025Q4 phishing     98       90         19         0
+ 2026Q1   benign    132      108         19         0
+ 2026Q1 phishing     79       71         17         0
+ 2026Q2   benign    131      102          0       131
+ 2026Q2 phishing    102       86          0       102
+ 2026Q3   benign    130      106          0       130
+ 2026Q3 phishing    105       96          0       105
+2026-11-08 09:36:53,634 WARNING s05_normalize: [main] 54 (quy, nhan) duoi 5.000 URL - can nhac gop theo nua nam:
+quarter    label  n_url
+ 2020Q1   benign    196
+ 2020Q1 phishing    125
+ 2020Q2   benign    196
+ 2020Q2 phishing    117
+ 2020Q3   benign    193
+ 2020Q3 phishing     84
+ 2020Q4   benign    188
+ 2020Q4 phishing    114
+ 2021Q1   benign    181
+ 2021Q1 phishing    118
+ 2021Q2   benign    183
+ 2021Q2 phishing    102
+ 2021Q3   benign    181
+ 2021Q3 phishing    119
+ 2021Q4   benign    179
+ 2021Q4 phishing    111
+ 2022Q1   benign    167
+ 2022Q1 phishing    113
+ 2022Q2   benign    172
+ 2022Q2 phishing    109
+ 2022Q3   benign    168
+ 2022Q3 phishing    100
+ 2022Q4   benign    165
+ 2022Q4 phishing     98
+ 2023Q1   benign    177
+ 2023Q1 phishing     87
+ 2023Q2   benign    162
+ 2023Q2 phishing    105
+ 2023Q3   benign    164
+ 2023Q3 phishing    124
+ 2023Q4   benign    155
+ 2023Q4 phishing     91
+ 2024Q1   benign    149
+ 2024Q1 phishing    101
+ 2024Q2   benign    158
+ 2024Q2 phishing    108
+ 2024Q3   benign    149
+ 2024Q3 phishing    116
+ 2024Q4   benign    152
+ 2024Q4 phishing     91
+ 2025Q1   benign    141
+ 2025Q1 phishing     77
+ 2025Q2   benign    138
+ 2025Q2 phishing     90
+ 2025Q3   benign    138
+ 2025Q3 phishing    100
+ 2025Q4   benign    141
+ 2025Q4 phishing     98
+ 2026Q1   benign    132
+ 2026Q1 phishing     79
+ 2026Q2   benign    131
+ 2026Q2 phishing    102
+ 2026Q3   benign    130
+ 2026Q3 phishing    105
+2026-11-08 09:36:53,635 INFO s05_normalize: [jpcert] gop 98 phishing + 4386 benign
+2026-11-08 09:36:53,636 INFO s05_normalize:   tran 20 URL/eTLD+1/quy: 4484 -> 4484
+2026-11-08 09:36:53,717 INFO s05_normalize: [jpcert] -> C:\Users\Admin\AppData\Local\Temp\tmpwouvaeen\processed\jpcert.csv.gz (4484 dong)
+quarter    label  n_url  n_etld1  n_heldout  n_locked
+ 2020Q1   benign    196      145         31         0
+ 2020Q1 phishing     25       25          3         0
+ 2020Q2   benign    196      149         31         0
+ 2020Q2 phishing     24       24          1         0
+ 2020Q3   benign    193      143         28         0
+ 2020Q3 phishing     11       11          4         0
+ 2020Q4   benign    188      145         26         0
+ 2021Q1   benign    181      138         23         0
+ 2021Q1 phishing      8        8          2         0
+ 2021Q2   benign    183      147         23         0
+ 2021Q2 phishing      9        9          1         0
+ 2021Q3   benign    181      138         28         0
+ 2021Q3 phishing      2        2          1         0
+ 2021Q4   benign    179      132         27         0
+ 2022Q1   benign    167      131         17         0
+ 2022Q1 phishing      7        7          2         0
+ 2022Q2   benign    172      133         29         0
+ 2022Q2 phishing      4        4          0         0
+ 2022Q3   benign    168      133         27         0
+ 2022Q3 phishing      2        2          0         0
+ 2022Q4   benign    165      121         25         0
+ 2023Q1   benign    177      134         31         0
+ 2023Q1 phishing      2        2          0         0
+ 2023Q2   benign    162      122         26         0
+ 2023Q3   benign    164      132         24         0
+ 2023Q3 phishing      3        3          0         0
+ 2023Q4   benign    155      124         32         0
+ 2024Q1   benign    149      118         27         0
+ 2024Q2   benign    158      126         14         0
+ 2024Q3   benign    149      117         17         0
+ 2024Q4   benign    152      121         33         0
+ 2025Q1   benign    141      108         16         0
+ 2025Q1 phishing      1        1          1         0
+ 2025Q2   benign    138      111         17         0
+ 2025Q3   benign    138      114         20         0
+ 2025Q4   benign    141      119         16         0
+ 2026Q1   benign    132      108         19         0
+ 2026Q2   benign    131      102          0       131
+ 2026Q3   benign    130      106          0       130
+2026-11-08 09:36:53,717 WARNING s05_normalize: [jpcert] 39 (quy, nhan) duoi 5.000 URL - can nhac gop theo nua nam:
+quarter    label  n_url
+ 2020Q1   benign    196
+ 2020Q1 phishing     25
+ 2020Q2   benign    196
+ 2020Q2 phishing     24
+ 2020Q3   benign    193
+ 2020Q3 phishing     11
+ 2020Q4   benign    188
+ 2021Q1   benign    181
+ 2021Q1 phishing      8
+ 2021Q2   benign    183
+ 2021Q2 phishing      9
+ 2021Q3   benign    181
+ 2021Q3 phishing      2
+ 2021Q4   benign    179
+ 2022Q1   benign    167
+ 2022Q1 phishing      7
+ 2022Q2   benign    172
+ 2022Q2 phishing      4
+ 2022Q3   benign    168
+ 2022Q3 phishing      2
+ 2022Q4   benign    165
+ 2023Q1   benign    177
+ 2023Q1 phishing      2
+ 2023Q2   benign    162
+ 2023Q3   benign    164
+ 2023Q3 phishing      3
+ 2023Q4   benign    155
+ 2024Q1   benign    149
+ 2024Q2   benign    158
+ 2024Q3   benign    149
+ 2024Q4   benign    152
+ 2025Q1   benign    141
+ 2025Q1 phishing      1
+ 2025Q2   benign    138
+ 2025Q3   benign    138
+ 2025Q4   benign    141
+ 2026Q1   benign    132
+ 2026Q2   benign    131
+ 2026Q3   benign    130
+2026-11-08 16:32:51,384 INFO s05_normalize: Nap PhishStats ...
+2026-11-08 16:32:51,384 INFO s05_normalize: Nap JPCERT/CC ...
+2026-11-08 16:32:51,893 INFO s05_normalize:   JPCERT: 13 dong thieu ngay, lay theo ten file thang
+2026-11-08 16:32:55,414 INFO s05_normalize:   chuan hoa: 283415 -> 283393 URL hop le
+2026-11-08 16:32:55,828 INFO s05_normalize:   loai trung phishing: 283393 -> 270540
+2026-11-08 16:32:55,847 INFO s05_normalize: Nap benign (Common Crawl) ...
+2026-11-08 16:32:59,063 INFO s05_normalize:   chuan hoa: 207584 -> 207584 URL hop le
+2026-11-08 16:32:59,153 INFO s05_normalize:   loai trung benign: 207584 -> 202696
+2026-11-08 16:32:59,456 INFO s05_normalize:   loc benign (host): 202696 -> 202494
+2026-11-08 16:32:59,468 WARNING s05_normalize: Khong co du lieu PhishStats - bo qua main.csv.gz
+2026-11-08 16:32:59,468 INFO s05_normalize: [jpcert] gop 270540 phishing + 202494 benign
+2026-11-08 16:33:00,072 INFO s05_normalize:   tran 20 URL/eTLD+1/quy: 473034 -> 448549
+2026-11-08 16:33:10,276 INFO s05_normalize: [jpcert] -> D:\job\pycharm\URLPhishingDrift\data\processed\jpcert.csv.gz (448549 dong)
+quarter    label  n_url  n_etld1  n_train  n_val  n_heldout  n_locked_heldout  pct_neardup_eval
+ 2020Q1   benign   6231      706     4271    494       1466                 0               0.7
+ 2020Q1 phishing   1703     1205     1246    162        295                 0               7.7
+ 2020Q2   benign   7201      778     5064    598       1539                 0               0.5
+ 2020Q2 phishing   2500     2014     1799    259        442                 0              10.0
+ 2020Q3   benign   7768      848     5392    749       1627                 0               0.7
+ 2020Q3 phishing   3184     2744     2266    334        584                 0              20.9
+ 2020Q4   benign   8307      902     5534    953       1820                 0               0.9
+ 2020Q4 phishing   3408     2942     2388    321        699                 0               7.4
+ 2021Q1   benign   8146      844     5742    772       1632                 0               1.1
+ 2021Q1 phishing   3092     2766     2167    303        622                 0               7.1
+ 2021Q2   benign   8567      957     6154    733       1680                 0               1.0
+ 2021Q2 phishing   4426     3435     3051    415        960                 0               5.2
+ 2021Q3   benign   7566      845     5152    783       1631                 0               0.9
+ 2021Q3 phishing   7077     5447     4987    627       1463                 0               4.6
+ 2021Q4   benign   6537      737     4466    675       1396                 0               0.9
+ 2021Q4 phishing  10999     9233     7641   1167       2191                 0               4.7
+ 2022Q1   benign   6860      763     4985    581       1294                 0               0.7
+ 2022Q1 phishing  10915     8351     7649   1152       2114                 0               4.3
+ 2022Q2   benign   9254      999     6347   1007       1900                 0               1.3
+ 2022Q2 phishing  14703    12448    10190   1453       3060                 0               7.2
+ 2022Q3   benign   7787      837     5575    706       1506                 0               0.5
+ 2022Q3 phishing  15695    13162    10988   1552       3155                 0               3.9
+ 2022Q4   benign   7563      833     5420    747       1396                 0               1.0
+ 2022Q4 phishing  10487     8171     7313   1072       2102                 0               7.6
+ 2023Q1   benign   6924      739     4902    664       1358                 0               0.6
+ 2023Q1 phishing   7662     5830     5347    827       1488                 0               4.4
+ 2023Q2   benign   8460      919     5892    862       1706                 0               1.0
+ 2023Q2 phishing  19548    13239    13788   2048       3712                 0               5.8
+ 2023Q3   benign   7024      806     4787    651       1586                 0               0.7
+ 2023Q3 phishing  13377     9717     9279   1467       2631                 0               4.2
+ 2023Q4   benign   7636      845     5244    738       1654                 0               1.3
+ 2023Q4 phishing  13898    10606     9696   1527       2675                 0               3.8
+ 2024Q1   benign   7205      784     5138    680       1387                 0               0.8
+ 2024Q1 phishing  16294    11593    11401   1667       3226                 0               3.2
+ 2024Q2   benign   9044      969     6395    859       1790                 0               0.3
+ 2024Q2 phishing  13308    10418     9246   1349       2713                 0               4.1
+ 2024Q3   benign   6588      715     4456    689       1443                 0               0.9
+ 2024Q3 phishing   8863     7213     6290    843       1730                 0               3.8
+ 2024Q4   benign   6442      715     4621    531       1290                 0               0.9
+ 2024Q4 phishing   9944     7345     6996    962       1986                 0               4.2
+ 2025Q1   benign   7491      818     5096    758       1637                 0               1.1
+ 2025Q1 phishing   6336     5487     4467    624       1245                 0               2.9
+ 2025Q2   benign   8474      975     5691    839       1944                 0               0.9
+ 2025Q2 phishing   7395     5744     5133    718       1544                 0              13.8
+ 2025Q3   benign   5434      600     3723    612       1099                 0               0.8
+ 2025Q3 phishing   8984     6915     6304    881       1799                 0               9.2
+ 2025Q4   benign   8405      910     5777    914       1714                 0               0.8
+ 2025Q4 phishing  13839     8468     9539   1421       2879                 0               3.4
+ 2026Q1   benign   8612      973     6133    861       1618                 0               0.6
+ 2026Q1 phishing   6542     5556     4591    674       1277                 0               1.6
+ 2026Q2   benign   6036      698        0      0          0              1158               3.5
+ 2026Q2 phishing   6365     5176        0      0          0              1219               0.7
+ 2026Q3   benign   6932      771        0      0          0              1347               1.7
+ 2026Q3 phishing   5511     4510        0      0          0              1110               0.3
+2026-11-08 16:33:10,281 WARNING s05_normalize: [jpcert] 6 (quy, nhan) duoi 5.000 URL - can nhac gop theo nua nam:
+quarter    label  n_url
+ 2020Q1 phishing   1703
+ 2020Q2 phishing   2500
+ 2020Q3 phishing   3184
+ 2020Q4 phishing   3408
+ 2021Q1 phishing   3092
+ 2021Q2 phishing   4426
+2026-11-08 16:54:21,675 INFO s05_normalize:   tran 50 URL/khuon chien dich/quy: 200 -> 130
+2026-11-08 16:54:21,711 INFO s05_normalize:   khop cau truc benign/phishing:
+quarter  n_phish  benign_pool  benign_chon  TV_truoc  TV_sau
+ 2022Q1     1000         5000         1000     0.478     0.0
+2026-11-08 16:54:21,764 INFO s05_normalize: Nap PhishStats ...
+2026-11-08 16:54:21,786 INFO s05_normalize: Phan phoi score PhishStats:
+count    3002.000000
+mean        4.982555
+std         2.893174
+min         0.000692
+5%          0.445124
+10%         0.974570
+25%         2.428794
+50%         4.963093
+75%         7.514838
+90%         8.995929
+max         9.998631
+2026-11-08 16:54:21,819 INFO s05_normalize:   chuan hoa: 3002 -> 3002 URL hop le
+2026-11-08 16:54:21,824 INFO s05_normalize:   loai trung phishing (ke ca chi khac http/https): 3001 -> 2784
+2026-11-08 16:54:21,824 INFO s05_normalize: Nap JPCERT/CC ...
+2026-11-08 16:54:21,848 INFO s05_normalize:   chuan hoa: 500 -> 500 URL hop le
+2026-11-08 16:54:21,850 INFO s05_normalize:   loai trung phishing (ke ca chi khac http/https): 500 -> 98
+2026-11-08 16:54:21,850 INFO s05_normalize: Nap benign (Common Crawl) ...
+2026-11-08 16:54:22,127 INFO s05_normalize:   benign commoncrawl: 5427 URL
+2026-11-08 16:54:22,128 INFO s05_normalize:   benign tranco_root: 0 URL
+2026-11-08 16:54:22,193 INFO s05_normalize:   chuan hoa: 5427 -> 5427 URL hop le
+2026-11-08 16:54:22,195 INFO s05_normalize:   loai trung benign: 5427 -> 4387
+2026-11-08 16:54:22,198 INFO s05_normalize:   loc benign (host): 4387 -> 4386
+2026-11-08 16:54:22,198 INFO s05_normalize: [main] gop 2784 phishing + 4386 benign
+2026-11-08 16:54:22,203 INFO s05_normalize:   tran 50 URL/khuon chien dich/quy: 2784 -> 1351
+2026-11-08 16:54:22,204 INFO s05_normalize:   tran 20 URL/eTLD+1/quy: 1351 -> 1351
+2026-11-08 16:54:22,295 INFO s05_normalize:   khop cau truc benign/phishing:
+quarter  n_phish  benign_pool  benign_chon  TV_truoc  TV_sau
+ 2020Q1       50          196            0      1.00    0.50
+ 2020Q2       50          196            0      1.00    0.50
+ 2020Q3       50          193            0      1.00    0.50
+ 2020Q4       50          188            0      1.00    0.50
+ 2021Q1       51          181            1      0.98    0.98
+ 2021Q2       50          183            0      1.00    0.50
+ 2021Q3       50          181            0      1.00    0.50
+ 2021Q4       50          179            0      1.00    0.50
+ 2022Q1       50          167            0      1.00    0.50
+ 2022Q2       50          172            0      1.00    0.50
+ 2022Q3       50          168            0      1.00    0.50
+ 2022Q4       50          165            0      1.00    0.50
+ 2023Q1       50          177            0      1.00    0.50
+ 2023Q2       50          162            0      1.00    0.50
+ 2023Q3       50          164            0      1.00    0.50
+ 2023Q4       50          155            0      1.00    0.50
+ 2024Q1       50          149            0      1.00    0.50
+ 2024Q2       50          158            0      1.00    0.50
+ 2024Q3       50          149            0      1.00    0.50
+ 2024Q4       50          152            0      1.00    0.50
+ 2025Q1       50          141            0      1.00    0.50
+ 2025Q2       50          138            0      1.00    0.50
+ 2025Q3       50          138            0      1.00    0.50
+ 2025Q4       50          141            0      1.00    0.50
+ 2026Q1       50          132            0      1.00    0.50
+ 2026Q2       50          131            0      1.00    0.50
+ 2026Q3       50          130            0      1.00    0.50
+2026-11-08 16:54:22,297 INFO s05_normalize:   tran 20 URL/eTLD+1/quy: 1 -> 1
+2026-11-08 16:54:22,349 INFO s05_normalize: [main] -> C:\Users\Admin\AppData\Local\Temp\tmpx9y_e_8g\processed\main.csv.gz (1352 dong)
+quarter    label  n_url  n_etld1  n_train  n_val  n_heldout  n_locked_heldout  pct_neardup_eval
+ 2020Q1 phishing     50       48       32      6         12                 0             100.0
+ 2020Q2 phishing     50       48       34      7          9                 0             100.0
+ 2020Q3 phishing     50       49       34      6         10                 0             100.0
+ 2020Q4 phishing     50       49       30      5         15                 0             100.0
+ 2021Q1   benign      1        1        1      0          0                 0               0.0
+ 2021Q1 phishing     51       46       36      4         11                 0             100.0
+ 2021Q2 phishing     50       49       41      4          5                 0             100.0
+ 2021Q3 phishing     50       47       31      4         15                 0             100.0
+ 2021Q4 phishing     50       47       37      4          9                 0             100.0
+ 2022Q1 phishing     50       45       39      2          9                 0             100.0
+ 2022Q2 phishing     50       48       29      5         16                 0             100.0
+ 2022Q3 phishing     50       48       33      8          9                 0             100.0
+ 2022Q4 phishing     50       49       40      2          8                 0             100.0
+ 2023Q1 phishing     50       47       36      7          7                 0             100.0
+ 2023Q2 phishing     50       45       35      8          7                 0             100.0
+ 2023Q3 phishing     50       50       33      8          9                 0             100.0
+ 2023Q4 phishing     50       43       40      2          8                 0             100.0
+ 2024Q1 phishing     50       47       30      4         16                 0             100.0
+ 2024Q2 phishing     50       47       40      2          8                 0             100.0
+ 2024Q3 phishing     50       49       38      5          7                 0             100.0
+ 2024Q4 phishing     50       47       34      7          9                 0             100.0
+ 2025Q1 phishing     50       49       34      4         12                 0             100.0
+ 2025Q2 phishing     50       48       34     10          6                 0             100.0
+ 2025Q3 phishing     50       47       36      3         11                 0             100.0
+ 2025Q4 phishing     50       46       41      1          8                 0             100.0
+ 2026Q1 phishing     50       45       34      3         13                 0             100.0
+ 2026Q2 phishing     50       49        0      0          0                 8             100.0
+ 2026Q3 phishing     50       46        0      0          0                 7             100.0
+2026-11-08 16:54:22,350 WARNING s05_normalize: [main] 28 (quy, nhan) duoi 5.000 URL - can nhac gop theo nua nam:
+quarter    label  n_url
+ 2020Q1 phishing     50
+ 2020Q2 phishing     50
+ 2020Q3 phishing     50
+ 2020Q4 phishing     50
+ 2021Q1   benign      1
+ 2021Q1 phishing     51
+ 2021Q2 phishing     50
+ 2021Q3 phishing     50
+ 2021Q4 phishing     50
+ 2022Q1 phishing     50
+ 2022Q2 phishing     50
+ 2022Q3 phishing     50
+ 2022Q4 phishing     50
+ 2023Q1 phishing     50
+ 2023Q2 phishing     50
+ 2023Q3 phishing     50
+ 2023Q4 phishing     50
+ 2024Q1 phishing     50
+ 2024Q2 phishing     50
+ 2024Q3 phishing     50
+ 2024Q4 phishing     50
+ 2025Q1 phishing     50
+ 2025Q2 phishing     50
+ 2025Q3 phishing     50
+ 2025Q4 phishing     50
+ 2026Q1 phishing     50
+ 2026Q2 phishing     50
+ 2026Q3 phishing     50
+2026-11-08 16:54:22,351 INFO s05_normalize: [jpcert] gop 98 phishing + 4386 benign
+2026-11-08 16:54:22,353 INFO s05_normalize:   tran 50 URL/khuon chien dich/quy: 98 -> 98
+2026-11-08 16:54:22,353 INFO s05_normalize:   tran 20 URL/eTLD+1/quy: 98 -> 98
+2026-11-08 16:54:22,389 INFO s05_normalize:   khop cau truc benign/phishing:
+quarter  n_phish  benign_pool  benign_chon  TV_truoc  TV_sau
+ 2020Q1       25          196            0       1.0     0.5
+ 2020Q2       24          196            0       1.0     0.5
+ 2020Q3       11          193            0       1.0     0.5
+ 2021Q1        8          181            0       1.0     0.5
+ 2021Q2        9          183            0       1.0     0.5
+ 2021Q3        2          181            0       1.0     0.5
+ 2022Q1        7          167            0       1.0     0.5
+ 2022Q2        4          172            0       1.0     0.5
+ 2022Q3        2          168            0       1.0     0.5
+ 2023Q1        2          177            0       1.0     0.5
+ 2023Q3        3          164            0       1.0     0.5
+ 2025Q1        1          141            0       1.0     0.5
+2026-11-08 16:54:22,390 INFO s05_normalize:   tran 20 URL/eTLD+1/quy: 0 -> 0
+2026-11-08 16:54:22,407 INFO s05_normalize: [jpcert] -> C:\Users\Admin\AppData\Local\Temp\tmpx9y_e_8g\processed\jpcert.csv.gz (98 dong)
+quarter    label  n_url  n_etld1  n_train  n_val  n_heldout  n_locked_heldout  pct_neardup_eval
+ 2020Q1 phishing     25       25       18      4          3                 0             100.0
+ 2020Q2 phishing     24       24       20      3          1                 0             100.0
+ 2020Q3 phishing     11       11        7      0          4                 0             100.0
+ 2021Q1 phishing      8        8        5      1          2                 0             100.0
+ 2021Q2 phishing      9        9        5      3          1                 0             100.0
+ 2021Q3 phishing      2        2        1      0          1                 0             100.0
+ 2022Q1 phishing      7        7        4      1          2                 0             100.0
+ 2022Q2 phishing      4        4        3      1          0                 0             100.0
+ 2022Q3 phishing      2        2        2      0          0                 0               0.0
+ 2023Q1 phishing      2        2        1      1          0                 0             100.0
+ 2023Q3 phishing      3        3        2      1          0                 0             100.0
+ 2025Q1 phishing      1        1        0      0          1                 0             100.0
+2026-11-08 16:54:22,408 WARNING s05_normalize: [jpcert] 12 (quy, nhan) duoi 5.000 URL - can nhac gop theo nua nam:
+quarter    label  n_url
+ 2020Q1 phishing     25
+ 2020Q2 phishing     24
+ 2020Q3 phishing     11
+ 2021Q1 phishing      8
+ 2021Q2 phishing      9
+ 2021Q3 phishing      2
+ 2022Q1 phishing      7
+ 2022Q2 phishing      4
+ 2022Q3 phishing      2
+ 2023Q1 phishing      2
+ 2023Q3 phishing      3
+ 2025Q1 phishing      1
+2026-11-08 17:25:44,411 INFO s05_normalize: Nap PhishStats ...
+2026-11-08 17:25:44,411 INFO s05_normalize: Nap JPCERT/CC ...
+2026-11-08 17:25:44,894 INFO s05_normalize:   JPCERT: 13 dong thieu ngay, lay theo ten file thang
+2026-11-08 17:25:48,430 INFO s05_normalize:   chuan hoa: 283415 -> 283393 URL hop le
+2026-11-08 17:25:48,852 INFO s05_normalize:   loai trung phishing (ke ca chi khac http/https): 283393 -> 267895
+2026-11-08 17:25:48,872 INFO s05_normalize: Nap benign (Common Crawl) ...
+2026-11-08 17:25:50,415 INFO s05_normalize:   benign commoncrawl: 799999 URL
+2026-11-08 17:25:51,229 INFO s05_normalize:   benign tranco_root: 351000 URL
+2026-11-08 17:26:06,327 INFO s05_normalize:   chuan hoa: 1150999 -> 1150999 URL hop le
+2026-11-08 17:26:06,876 INFO s05_normalize:   loai trung benign: 1150999 -> 1007849
+2026-11-08 17:26:07,454 INFO s05_normalize:   loc benign (host): 1007849 -> 1007024
+2026-11-08 17:26:07,551 WARNING s05_normalize: Khong co du lieu PhishStats - bo qua main.csv.gz
+2026-11-08 17:26:07,551 INFO s05_normalize: [jpcert] gop 267895 phishing + 1007024 benign
+2026-11-08 17:26:08,004 INFO s05_normalize:   tran 50 URL/khuon chien dich/quy: 267895 -> 238496
+2026-11-08 17:26:08,319 INFO s05_normalize:   tran 20 URL/eTLD+1/quy: 238496 -> 216242
+2026-11-08 17:26:12,032 INFO s05_normalize:   khop cau truc benign/phishing:
+quarter  n_phish  benign_pool  benign_chon  TV_truoc  TV_sau
+ 2020Q1     1699        36034         1699     0.251   0.000
+ 2020Q2     2477        38745         2477     0.280   0.000
+ 2020Q3     2930        40465         2930     0.358   0.000
+ 2020Q4     3323        41706         3323     0.460   0.000
+ 2021Q1     3008        41325         3008     0.430   0.000
+ 2021Q2     4387        42226         4387     0.532   0.000
+ 2021Q3     6518        37540         6518     0.510   0.000
+ 2021Q4    10573        33689         9921     0.531   0.022
+ 2022Q1    10064        34810        10064     0.554   0.000
+ 2022Q2    13587        43889        11557     0.593   0.060
+ 2022Q3    13495        39007        10888     0.567   0.076
+ 2022Q4     8715        37505         8715     0.565   0.000
+ 2023Q1     6718        35061         6718     0.536   0.000
+ 2023Q2    16313        40641        10815     0.629   0.123
+ 2023Q3    10864        35067         9866     0.557   0.038
+ 2023Q4    12814        37702        10760     0.620   0.068
+ 2024Q1    15546        36260        11201     0.649   0.121
+ 2024Q2    12612        42695        10087     0.627   0.173
+ 2024Q3     8635        32999         7971     0.532   0.073
+ 2024Q4     9222        32464         8184     0.510   0.105
+ 2025Q1     5284        36241         4250     0.469   0.166
+ 2025Q2     6206        39991         5024     0.523   0.173
+ 2025Q3     6671        28074         5667     0.440   0.122
+ 2025Q4     7815        39383         6339     0.547   0.162
+ 2026Q1     5592        39803         4713     0.466   0.122
+ 2026Q2     5893        30138         5117     0.416   0.105
+ 2026Q3     5281        33564         4081     0.466   0.182
+2026-11-08 17:26:12,330 INFO s05_normalize:   tran 20 URL/eTLD+1/quy: 186280 -> 184745
+2026-11-08 17:26:20,675 INFO s05_normalize: [jpcert] -> D:\job\pycharm\URLPhishingDrift\data\processed\jpcert.csv.gz (400987 dong)
+quarter    label  n_url  n_etld1  n_train  n_val  n_heldout  n_locked_heldout  pct_neardup_eval
+ 2020Q1   benign   1699      897     1185    153        361                 0               1.4
+ 2020Q1 phishing   1699     1205     1242    162        295                 0               7.7
+ 2020Q2   benign   2477     1385     1714    261        502                 0               1.4
+ 2020Q2 phishing   2477     2012     1783    255        439                 0               9.8
+ 2020Q3   benign   2930     1848     2028    307        595                 0               1.7
+ 2020Q3 phishing   2930     2525     2090    306        534                 0              14.9
+ 2020Q4   benign   3323     2430     2316    336        671                 0               2.8
+ 2020Q4 phishing   3323     2888     2330    313        680                 0               5.6
+ 2021Q1   benign   3008     2030     2123    296        589                 0               2.4
+ 2021Q1 phishing   3008     2737     2108    295        605                 0               6.1
+ 2021Q2   benign   4387     3148     3098    410        879                 0               3.9
+ 2021Q2 phishing   4387     3433     3018    412        957                 0               5.2
+ 2021Q3   benign   6517     4330     4542    705       1270                 0               2.8
+ 2021Q3 phishing   6518     5251     4604    582       1332                 0               4.2
+ 2021Q4   benign   9854     6579     6827    949       2078                 0               4.3
+ 2021Q4 phishing  10573     9022     7356   1114       2103                 0               4.8
+ 2022Q1   benign  10019     6701     7272    893       1854                 0               6.9
+ 2022Q1 phishing  10064     7772     7044   1061       1959                 0               4.6
+ 2022Q2   benign  11545     7172     8017   1243       2285                 0               4.8
+ 2022Q2 phishing  13587    11772     9413   1339       2835                 0               7.0
+ 2022Q3   benign  10828     6929     7606   1062       2160                 0               4.9
+ 2022Q3 phishing  13495    11354     9432   1326       2737                 0               3.7
+ 2022Q4   benign   8695     6063     6150    867       1678                 0               5.3
+ 2022Q4 phishing   8715     6686     6094    870       1751                 0               7.0
+ 2023Q1   benign   6718     4514     4764    646       1308                 0               5.0
+ 2023Q1 phishing   6718     4945     4668    739       1311                 0               4.0
+ 2023Q2   benign  10815     7065     7611   1133       2071                 0               5.8
+ 2023Q2 phishing  16313    10569    11503   1706       3104                 0               3.5
+ 2023Q3   benign   9842     6542     6811   1004       2027                 0               5.4
+ 2023Q3 phishing  10864     7963     7533   1202       2129                 0               2.9
+ 2023Q4   benign  10735     7804     7421   1089       2225                 0               6.6
+ 2023Q4 phishing  12814     9960     8950   1392       2472                 0               3.9
+ 2024Q1   benign  11183     8484     7783   1081       2319                 0               6.8
+ 2024Q1 phishing  15546    11127    10853   1597       3096                 0               2.9
+ 2024Q2   benign   9991     5944     6944    973       2074                 0               4.3
+ 2024Q2 phishing  12612     9857     8764   1278       2570                 0               3.5
+ 2024Q3   benign   7930     5388     5429    811       1690                 0               6.1
+ 2024Q3 phishing   8635     7077     6160    810       1665                 0               3.6
+ 2024Q4   benign   8055     5086     5677    806       1572                 0               5.7
+ 2024Q4 phishing   9222     7189     6508    872       1842                 0               4.6
+ 2025Q1   benign   4046     1628     2784    413        849                 0               2.5
+ 2025Q1 phishing   5284     4600     3719    522       1043                 0               3.4
+ 2025Q2   benign   4964     2290     3376    489       1099                 0               1.5
+ 2025Q2 phishing   6206     4939     4307    600       1299                 0              12.1
+ 2025Q3   benign   5428     1831     3769    587       1072                 0               1.0
+ 2025Q3 phishing   6671     5200     4662    667       1342                 0               8.5
+ 2025Q4   benign   6182     2275     4378    659       1145                 0               0.8
+ 2025Q4 phishing   7815     5125     5393    797       1625                 0               3.6
+ 2026Q1   benign   4611     1428     3248    460        903                 0               0.4
+ 2026Q1 phishing   5592     4661     3924    569       1099                 0               1.9
+ 2026Q2   benign   4971     1270        0      0          0              1016               3.6
+ 2026Q2 phishing   5893     4775        0      0          0              1133               0.7
+ 2026Q3   benign   3992     1055        0      0          0               766               2.0
+ 2026Q3 phishing   5281     4295        0      0          0              1072               0.2
+2026-11-08 17:26:20,675 WARNING s05_normalize: [jpcert] 17 (quy, nhan) duoi 5.000 URL - can nhac gop theo nua nam:
+quarter    label  n_url
+ 2020Q1   benign   1699
+ 2020Q1 phishing   1699
+ 2020Q2   benign   2477
+ 2020Q2 phishing   2477
+ 2020Q3   benign   2930
+ 2020Q3 phishing   2930
+ 2020Q4   benign   3323
+ 2020Q4 phishing   3323
+ 2021Q1   benign   3008
+ 2021Q1 phishing   3008
+ 2021Q2   benign   4387
+ 2021Q2 phishing   4387
+ 2025Q1   benign   4046
+ 2025Q2   benign   4964
+ 2026Q1   benign   4611
+ 2026Q2   benign   4971
+ 2026Q3   benign   3992
+2026-11-08 19:04:27,764 INFO s05_normalize:   tran 50 URL/khuon chien dich/quy: 200 -> 130
+2026-11-08 19:04:27,796 INFO s05_normalize:   khop cau truc benign/phishing:
+quarter  n_phish  benign_pool  benign_chon  TV_truoc  TV_sau
+ 2022Q1     1000         5000         1000     0.478     0.0
+2026-11-08 19:04:27,796 INFO s05_normalize:   tran 10% benign/duoi ten mien/quy (tru com): 3100 -> 1910
+2026-11-08 19:04:27,844 INFO s05_normalize: Nap PhishStats ...
+2026-11-08 19:04:27,864 INFO s05_normalize: Phan phoi score PhishStats:
+count    3002.000000
+mean        4.982555
+std         2.893174
+min         0.000692
+5%          0.445124
+10%         0.974570
+25%         2.428794
+50%         4.963093
+75%         7.514838
+90%         8.995929
+max         9.998631
+2026-11-08 19:04:27,892 INFO s05_normalize:   chuan hoa: 3002 -> 3002 URL hop le
+2026-11-08 19:04:27,908 INFO s05_normalize:   loai trung phishing (ke ca chi khac http/https): 3001 -> 2784
+2026-11-08 19:04:27,908 INFO s05_normalize: Nap JPCERT/CC ...
+2026-11-08 19:04:27,923 INFO s05_normalize:   chuan hoa: 500 -> 500 URL hop le
+2026-11-08 19:04:27,939 INFO s05_normalize:   loai trung phishing (ke ca chi khac http/https): 500 -> 98
+2026-11-08 19:04:27,939 INFO s05_normalize: Nap benign (Common Crawl) ...
+2026-11-08 19:04:28,195 INFO s05_normalize:   benign commoncrawl: 5427 URL
+2026-11-08 19:04:28,195 INFO s05_normalize:   benign tranco_root: 0 URL
+2026-11-08 19:04:28,251 INFO s05_normalize:   chuan hoa: 5427 -> 5427 URL hop le
+2026-11-08 19:04:28,251 INFO s05_normalize:   loai trung benign: 5427 -> 4387
+2026-11-08 19:04:28,251 INFO s05_normalize:   loc benign (host): 4387 -> 4386
+2026-11-08 19:04:28,251 INFO s05_normalize: [main] gop 2784 phishing + 4386 benign
+2026-11-08 19:04:28,251 INFO s05_normalize:   tran 50 URL/khuon chien dich/quy: 2784 -> 1351
+2026-11-08 19:04:28,251 INFO s05_normalize:   tran 20 URL/eTLD+1/quy: 1351 -> 1351
+2026-11-08 19:04:28,332 INFO s05_normalize:   khop cau truc benign/phishing:
+quarter  n_phish  benign_pool  benign_chon  TV_truoc  TV_sau
+ 2020Q1       50          196            0      1.00    0.50
+ 2020Q2       50          196            0      1.00    0.50
+ 2020Q3       50          193            0      1.00    0.50
+ 2020Q4       50          188            0      1.00    0.50
+ 2021Q1       51          181            1      0.98    0.98
+ 2021Q2       50          183            0      1.00    0.50
+ 2021Q3       50          181            0      1.00    0.50
+ 2021Q4       50          179            0      1.00    0.50
+ 2022Q1       50          167            0      1.00    0.50
+ 2022Q2       50          172            0      1.00    0.50
+ 2022Q3       50          168            0      1.00    0.50
+ 2022Q4       50          165            0      1.00    0.50
+ 2023Q1       50          177            0      1.00    0.50
+ 2023Q2       50          162            0      1.00    0.50
+ 2023Q3       50          164            0      1.00    0.50
+ 2023Q4       50          155            0      1.00    0.50
+ 2024Q1       50          149            0      1.00    0.50
+ 2024Q2       50          158            0      1.00    0.50
+ 2024Q3       50          149            0      1.00    0.50
+ 2024Q4       50          152            0      1.00    0.50
+ 2025Q1       50          141            0      1.00    0.50
+ 2025Q2       50          138            0      1.00    0.50
+ 2025Q3       50          138            0      1.00    0.50
+ 2025Q4       50          141            0      1.00    0.50
+ 2026Q1       50          132            0      1.00    0.50
+ 2026Q2       50          131            0      1.00    0.50
+ 2026Q3       50          130            0      1.00    0.50
+2026-11-08 19:04:28,332 INFO s05_normalize:   tran 20 URL/eTLD+1/quy: 1 -> 1
+2026-11-08 19:04:28,332 INFO s05_normalize:   tran 10% benign/duoi ten mien/quy (tru com): 1 -> 1
+2026-11-08 19:04:28,380 INFO s05_normalize: [main] -> C:\Users\Admin\AppData\Local\Temp\tmp314zrauu\processed\main.csv.gz (1352 dong)
+quarter    label  n_url  n_etld1  n_train  n_val  n_heldout  n_locked_heldout  pct_neardup_eval
+ 2020Q1 phishing     50       48       32      6         12                 0             100.0
+ 2020Q2 phishing     50       48       34      7          9                 0             100.0
+ 2020Q3 phishing     50       49       34      6         10                 0             100.0
+ 2020Q4 phishing     50       49       30      5         15                 0             100.0
+ 2021Q1   benign      1        1        1      0          0                 0               0.0
+ 2021Q1 phishing     51       46       36      4         11                 0             100.0
+ 2021Q2 phishing     50       49       41      4          5                 0             100.0
+ 2021Q3 phishing     50       47       31      4         15                 0             100.0
+ 2021Q4 phishing     50       47       37      4          9                 0             100.0
+ 2022Q1 phishing     50       45       39      2          9                 0             100.0
+ 2022Q2 phishing     50       48       29      5         16                 0             100.0
+ 2022Q3 phishing     50       48       33      8          9                 0             100.0
+ 2022Q4 phishing     50       49       40      2          8                 0             100.0
+ 2023Q1 phishing     50       47       36      7          7                 0             100.0
+ 2023Q2 phishing     50       45       35      8          7                 0             100.0
+ 2023Q3 phishing     50       50       33      8          9                 0             100.0
+ 2023Q4 phishing     50       43       40      2          8                 0             100.0
+ 2024Q1 phishing     50       47       30      4         16                 0             100.0
+ 2024Q2 phishing     50       47       40      2          8                 0             100.0
+ 2024Q3 phishing     50       49       38      5          7                 0             100.0
+ 2024Q4 phishing     50       47       34      7          9                 0             100.0
+ 2025Q1 phishing     50       49       34      4         12                 0             100.0
+ 2025Q2 phishing     50       48       34     10          6                 0             100.0
+ 2025Q3 phishing     50       47       36      3         11                 0             100.0
+ 2025Q4 phishing     50       46       41      1          8                 0             100.0
+ 2026Q1 phishing     50       45       34      3         13                 0             100.0
+ 2026Q2 phishing     50       49        0      0          0                 8             100.0
+ 2026Q3 phishing     50       46        0      0          0                 7             100.0
+2026-11-08 19:04:28,380 WARNING s05_normalize: [main] 28 (quy, nhan) duoi 5.000 URL - can nhac gop theo nua nam:
+quarter    label  n_url
+ 2020Q1 phishing     50
+ 2020Q2 phishing     50
+ 2020Q3 phishing     50
+ 2020Q4 phishing     50
+ 2021Q1   benign      1
+ 2021Q1 phishing     51
+ 2021Q2 phishing     50
+ 2021Q3 phishing     50
+ 2021Q4 phishing     50
+ 2022Q1 phishing     50
+ 2022Q2 phishing     50
+ 2022Q3 phishing     50
+ 2022Q4 phishing     50
+ 2023Q1 phishing     50
+ 2023Q2 phishing     50
+ 2023Q3 phishing     50
+ 2023Q4 phishing     50
+ 2024Q1 phishing     50
+ 2024Q2 phishing     50
+ 2024Q3 phishing     50
+ 2024Q4 phishing     50
+ 2025Q1 phishing     50
+ 2025Q2 phishing     50
+ 2025Q3 phishing     50
+ 2025Q4 phishing     50
+ 2026Q1 phishing     50
+ 2026Q2 phishing     50
+ 2026Q3 phishing     50
+2026-11-08 19:04:28,396 INFO s05_normalize: [jpcert] gop 98 phishing + 4386 benign
+2026-11-08 19:04:28,396 INFO s05_normalize:   tran 50 URL/khuon chien dich/quy: 98 -> 98
+2026-11-08 19:04:28,396 INFO s05_normalize:   tran 20 URL/eTLD+1/quy: 98 -> 98
+2026-11-08 19:04:28,432 INFO s05_normalize:   khop cau truc benign/phishing:
+quarter  n_phish  benign_pool  benign_chon  TV_truoc  TV_sau
+ 2020Q1       25          196            0       1.0     0.5
+ 2020Q2       24          196            0       1.0     0.5
+ 2020Q3       11          193            0       1.0     0.5
+ 2021Q1        8          181            0       1.0     0.5
+ 2021Q2        9          183            0       1.0     0.5
+ 2021Q3        2          181            0       1.0     0.5
+ 2022Q1        7          167            0       1.0     0.5
+ 2022Q2        4          172            0       1.0     0.5
+ 2022Q3        2          168            0       1.0     0.5
+ 2023Q1        2          177            0       1.0     0.5
+ 2023Q3        3          164            0       1.0     0.5
+ 2025Q1        1          141            0       1.0     0.5
+2026-11-08 19:04:28,434 INFO s05_normalize:   tran 20 URL/eTLD+1/quy: 0 -> 0
+2026-11-08 19:04:28,434 INFO s05_normalize:   tran 10% benign/duoi ten mien/quy (tru com): 0 -> 0
+2026-11-08 19:04:28,444 INFO s05_normalize: [jpcert] -> C:\Users\Admin\AppData\Local\Temp\tmp314zrauu\processed\jpcert.csv.gz (98 dong)
+quarter    label  n_url  n_etld1  n_train  n_val  n_heldout  n_locked_heldout  pct_neardup_eval
+ 2020Q1 phishing     25       25       18      4          3                 0             100.0
+ 2020Q2 phishing     24       24       20      3          1                 0             100.0
+ 2020Q3 phishing     11       11        7      0          4                 0             100.0
+ 2021Q1 phishing      8        8        5      1          2                 0             100.0
+ 2021Q2 phishing      9        9        5      3          1                 0             100.0
+ 2021Q3 phishing      2        2        1      0          1                 0             100.0
+ 2022Q1 phishing      7        7        4      1          2                 0             100.0
+ 2022Q2 phishing      4        4        3      1          0                 0             100.0
+ 2022Q3 phishing      2        2        2      0          0                 0               0.0
+ 2023Q1 phishing      2        2        1      1          0                 0             100.0
+ 2023Q3 phishing      3        3        2      1          0                 0             100.0
+ 2025Q1 phishing      1        1        0      0          1                 0             100.0
+2026-11-08 19:04:28,444 WARNING s05_normalize: [jpcert] 12 (quy, nhan) duoi 5.000 URL - can nhac gop theo nua nam:
+quarter    label  n_url
+ 2020Q1 phishing     25
+ 2020Q2 phishing     24
+ 2020Q3 phishing     11
+ 2021Q1 phishing      8
+ 2021Q2 phishing      9
+ 2021Q3 phishing      2
+ 2022Q1 phishing      7
+ 2022Q2 phishing      4
+ 2022Q3 phishing      2
+ 2023Q1 phishing      2
+ 2023Q3 phishing      3
+ 2025Q1 phishing      1
+2026-11-08 19:04:29,717 INFO s05_normalize: Nap PhishStats ...
+2026-11-08 19:04:29,719 INFO s05_normalize: Nap JPCERT/CC ...
+2026-11-08 19:04:30,214 INFO s05_normalize:   JPCERT: 13 dong thieu ngay, lay theo ten file thang
+2026-11-08 19:04:33,775 INFO s05_normalize:   chuan hoa: 283415 -> 283393 URL hop le
+2026-11-08 19:04:34,203 INFO s05_normalize:   loai trung phishing (ke ca chi khac http/https): 283393 -> 267895
+2026-11-08 19:04:34,235 INFO s05_normalize: Nap benign (Common Crawl) ...
+2026-11-08 19:04:35,510 INFO s05_normalize:   benign commoncrawl: 799999 URL
+2026-11-08 19:04:36,142 INFO s05_normalize:   benign tranco_root: 351000 URL
+2026-11-08 19:04:51,571 INFO s05_normalize:   chuan hoa: 1150999 -> 1150999 URL hop le
+2026-11-08 19:04:52,189 INFO s05_normalize:   loai trung benign: 1150999 -> 1007849
+2026-11-08 19:04:52,843 INFO s05_normalize:   loc benign (host): 1007849 -> 1007024
+2026-11-08 19:04:52,925 WARNING s05_normalize: Khong co du lieu PhishStats - bo qua main.csv.gz
+2026-11-08 19:04:52,926 INFO s05_normalize: [jpcert] gop 267895 phishing + 1007024 benign
+2026-11-08 19:04:53,403 INFO s05_normalize:   tran 50 URL/khuon chien dich/quy: 267895 -> 238496
+2026-11-08 19:04:53,754 INFO s05_normalize:   tran 20 URL/eTLD+1/quy: 238496 -> 216242
+2026-11-08 19:04:57,716 INFO s05_normalize:   khop cau truc benign/phishing:
+quarter  n_phish  benign_pool  benign_chon  TV_truoc  TV_sau
+ 2020Q1     1699        36034         1699     0.251   0.000
+ 2020Q2     2477        38745         2477     0.280   0.000
+ 2020Q3     2930        40465         2930     0.358   0.000
+ 2020Q4     3323        41706         3323     0.460   0.000
+ 2021Q1     3008        41325         3008     0.430   0.000
+ 2021Q2     4387        42226         4387     0.532   0.000
+ 2021Q3     6518        37540         6518     0.510   0.000
+ 2021Q4    10573        33689         9921     0.531   0.022
+ 2022Q1    10064        34810        10064     0.554   0.000
+ 2022Q2    13587        43889        11557     0.593   0.060
+ 2022Q3    13495        39007        10888     0.567   0.076
+ 2022Q4     8715        37505         8715     0.565   0.000
+ 2023Q1     6718        35061         6718     0.536   0.000
+ 2023Q2    16313        40641        10815     0.629   0.123
+ 2023Q3    10864        35067         9866     0.557   0.038
+ 2023Q4    12814        37702        10760     0.620   0.068
+ 2024Q1    15546        36260        11201     0.649   0.121
+ 2024Q2    12612        42695        10087     0.627   0.173
+ 2024Q3     8635        32999         7971     0.532   0.073
+ 2024Q4     9222        32464         8184     0.510   0.105
+ 2025Q1     5284        36241         4250     0.469   0.166
+ 2025Q2     6206        39991         5024     0.523   0.173
+ 2025Q3     6671        28074         5667     0.440   0.122
+ 2025Q4     7815        39383         6339     0.547   0.162
+ 2026Q1     5592        39803         4713     0.466   0.122
+ 2026Q2     5893        30138         5117     0.416   0.105
+ 2026Q3     5281        33564         4081     0.466   0.182
+2026-11-08 19:04:58,062 INFO s05_normalize:   tran 20 URL/eTLD+1/quy: 186280 -> 184745
+2026-11-08 19:04:58,287 INFO s05_normalize:   tran 10% benign/duoi ten mien/quy (tru com): 184745 -> 178968
+2026-11-08 19:05:06,924 INFO s05_normalize: [jpcert] -> D:\job\pycharm\URLPhishingDrift\data\processed\jpcert.csv.gz (395210 dong)
+quarter    label  n_url  n_etld1  n_train  n_val  n_heldout  n_locked_heldout  pct_neardup_eval
+ 2020Q1   benign   1660      890     1155    150        355                 0               1.4
+ 2020Q1 phishing   1699     1205     1242    162        295                 0               7.7
+ 2020Q2   benign   2477     1385     1714    261        502                 0               1.4
+ 2020Q2 phishing   2477     2012     1783    255        439                 0               9.8
+ 2020Q3   benign   2930     1848     2028    307        595                 0               1.7
+ 2020Q3 phishing   2930     2525     2090    306        534                 0              14.9
+ 2020Q4   benign   3256     2414     2279    323        654                 0               2.7
+ 2020Q4 phishing   3323     2888     2330    313        680                 0               5.6
+ 2021Q1   benign   2641     1967     1863    267        511                 0               2.7
+ 2021Q1 phishing   3008     2737     2108    295        605                 0               6.1
+ 2021Q2   benign   4387     3148     3098    410        879                 0               3.9
+ 2021Q2 phishing   4387     3433     3018    412        957                 0               5.2
+ 2021Q3   benign   6517     4330     4542    705       1270                 0               2.8
+ 2021Q3 phishing   6518     5251     4604    582       1332                 0               4.2
+ 2021Q4   benign   9472     6453     6567    918       1987                 0               4.3
+ 2021Q4 phishing  10573     9022     7356   1114       2103                 0               4.8
+ 2022Q1   benign   9963     6694     7227    889       1847                 0               6.9
+ 2022Q1 phishing  10064     7772     7044   1061       1959                 0               4.6
+ 2022Q2   benign  10609     6948     7390   1146       2073                 0               5.0
+ 2022Q2 phishing  13587    11772     9413   1339       2835                 0               7.0
+ 2022Q3   benign  10481     6863     7350   1038       2093                 0               5.0
+ 2022Q3 phishing  13495    11354     9432   1326       2737                 0               3.7
+ 2022Q4   benign   8371     5994     5919    837       1615                 0               5.3
+ 2022Q4 phishing   8715     6686     6094    870       1751                 0               7.0
+ 2023Q1   benign   6584     4510     4669    638       1277                 0               5.1
+ 2023Q1 phishing   6718     4945     4668    739       1311                 0               4.0
+ 2023Q2   benign  10547     7059     7414   1109       2024                 0               5.9
+ 2023Q2 phishing  16313    10569    11503   1706       3104                 0               3.5
+ 2023Q3   benign   9842     6542     6811   1004       2027                 0               5.4
+ 2023Q3 phishing  10864     7963     7533   1202       2129                 0               2.9
+ 2023Q4   benign  10735     7804     7421   1089       2225                 0               6.6
+ 2023Q4 phishing  12814     9960     8950   1392       2472                 0               3.9
+ 2024Q1   benign  11183     8484     7783   1081       2319                 0               6.8
+ 2024Q1 phishing  15546    11127    10853   1597       3096                 0               2.9
+ 2024Q2   benign   9374     5927     6512    902       1960                 0               4.6
+ 2024Q2 phishing  12612     9857     8764   1278       2570                 0               3.5
+ 2024Q3   benign   7930     5388     5429    811       1690                 0               6.1
+ 2024Q3 phishing   8635     7077     6160    810       1665                 0               3.6
+ 2024Q4   benign   8055     5086     5677    806       1572                 0               5.7
+ 2024Q4 phishing   9222     7189     6508    872       1842                 0               4.6
+ 2025Q1   benign   3898     1616     2690    390        818                 0               2.6
+ 2025Q1 phishing   5284     4600     3719    522       1043                 0               3.4
+ 2025Q2   benign   4964     2290     3376    489       1099                 0               1.5
+ 2025Q2 phishing   6206     4939     4307    600       1299                 0              12.1
+ 2025Q3   benign   5428     1831     3769    587       1072                 0               1.0
+ 2025Q3 phishing   6671     5200     4662    667       1342                 0               8.5
+ 2025Q4   benign   5001     2210     3562    502        937                 0               1.0
+ 2025Q4 phishing   7815     5125     5393    797       1625                 0               3.6
+ 2026Q1   benign   3808     1369     2686    385        737                 0               0.4
+ 2026Q1 phishing   5592     4661     3924    569       1099                 0               1.9
+ 2026Q2   benign   4971     1270        0      0          0              1016               3.6
+ 2026Q2 phishing   5893     4775        0      0          0              1133               0.7
+ 2026Q3   benign   3884     1051        0      0          0               749               2.1
+ 2026Q3 phishing   5281     4295        0      0          0              1072               0.2
+2026-11-08 19:05:06,924 WARNING s05_normalize: [jpcert] 17 (quy, nhan) duoi 5.000 URL - can nhac gop theo nua nam:
+quarter    label  n_url
+ 2020Q1   benign   1660
+ 2020Q1 phishing   1699
+ 2020Q2   benign   2477
+ 2020Q2 phishing   2477
+ 2020Q3   benign   2930
+ 2020Q3 phishing   2930
+ 2020Q4   benign   3256
+ 2020Q4 phishing   3323
+ 2021Q1   benign   2641
+ 2021Q1 phishing   3008
+ 2021Q2   benign   4387
+ 2021Q2 phishing   4387
+ 2025Q1   benign   3898
+ 2025Q2   benign   4964
+ 2026Q1   benign   3808
+ 2026Q2   benign   4971
+ 2026Q3   benign   3884
+2026-11-25 19:58:22,006 INFO s05_normalize:   tran 50 URL/khuon chien dich/quy: 698 -> 698
+2026-11-25 19:58:22,007 INFO s05_normalize:   tran 20 URL/eTLD+1/quy: 698 -> 698
+2026-11-25 19:59:00,578 INFO s05_normalize:   tran 50 URL/khuon chien dich/quy: 80595 -> 76941
+2026-11-25 19:59:00,650 INFO s05_normalize:   tran 20 URL/eTLD+1/quy: 76941 -> 59284
+2026-11-25 20:59:29,626 INFO s05_normalize:   tran 50 URL/khuon chien dich/quy: 698 -> 698
+2026-11-25 20:59:29,627 INFO s05_normalize:   tran 20 URL/eTLD+1/quy: 698 -> 698
+2026-11-25 21:00:18,774 INFO s05_normalize:   tran 50 URL/khuon chien dich/quy: 80595 -> 76941
+2026-11-25 21:00:18,853 INFO s05_normalize:   tran 20 URL/eTLD+1/quy: 76941 -> 59284

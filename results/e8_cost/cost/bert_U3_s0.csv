@@ -1,0 +1,4 @@
+model,policy,step,task,n_fit,update_sec,gpu_peak_mb,replay_buffer,adv_buffer
+bert,U3,1,2020Q3,4118,3.564,2771.35986328125,0,0
+bert,U3,2,2020Q4,4609,4.053,2772.23486328125,0,0
+bert,U3,3,2021Q1,3971,3.455,2770.77978515625,0,0

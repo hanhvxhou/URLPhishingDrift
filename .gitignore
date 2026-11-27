@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.idea/
+.venv/
+# du lieu tho va trung gian (tai lai bang s02-s05)
+data/raw/
+data/processed/*.csv.gz
+!release/*.csv.gz
+# checkpoint mo hinh va diem (rat lon)
+results/**/ckpt/
+results/**/scores/
+*.pkl
+*.pt
+# tap ung vien tan cong thich nghi (rat lon, sinh lai bang e7_adaptive.py)
+data/processed/adv_*_adaptive_*.csv.gz
+release/adv_*_adaptive_*.csv.gz

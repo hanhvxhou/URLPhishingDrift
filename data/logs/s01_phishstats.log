@@ -1,0 +1,14 @@
+2026-11-08 08:32:19,082 INFO s01_phishstats: PROBE PhishStats: https://api.phishstats.info/api/phishing
+2026-11-08 08:32:21,540 WARNING s01_phishstats: HTTP 502, thu lai 1/6 sau 60s
+2026-11-08 08:33:22,553 WARNING s01_phishstats: HTTP 502, thu lai 2/6 sau 60s
+2026-11-08 08:34:23,964 WARNING s01_phishstats: HTTP 502, thu lai 3/6 sau 60s
+2026-11-08 08:35:26,460 WARNING s01_phishstats: HTTP 502, thu lai 4/6 sau 60s
+2026-11-08 08:36:28,446 WARNING s01_phishstats: HTTP 502, thu lai 5/6 sau 60s
+2026-11-08 08:37:29,420 WARNING s01_phishstats: HTTP 502, thu lai 6/6 sau 64s
+2026-11-08 09:03:00,406 INFO s01_phishstats: PROBE PhishStats: https://api.phishstats.info/api/phishing
+2026-11-08 09:03:00,881 WARNING s01_phishstats: HTTP 502, thu lai 1/6 sau 60s
+2026-11-08 09:04:02,161 WARNING s01_phishstats: HTTP 502, thu lai 2/6 sau 60s
+2026-11-08 09:05:02,629 WARNING s01_phishstats: HTTP 502, thu lai 3/6 sau 60s
+2026-11-08 09:06:03,302 WARNING s01_phishstats: HTTP 502, thu lai 4/6 sau 60s
+2026-11-08 09:07:04,006 WARNING s01_phishstats: HTTP 502, thu lai 5/6 sau 60s
+2026-11-08 09:08:04,907 WARNING s01_phishstats: HTTP 502, thu lai 6/6 sau 64s

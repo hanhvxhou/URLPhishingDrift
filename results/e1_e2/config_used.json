@@ -1,0 +1,71 @@
+{
+  "cfgs": {
+    "formal7": {},
+    "xgb": {
+      "n_estimators": 800,
+      "max_depth": 8,
+      "learning_rate": 0.08,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8,
+      "min_child_weight": 2,
+      "early_stopping_rounds": 50
+    },
+    "cnn": {
+      "max_len": 200,
+      "emb": 64,
+      "conv": 128,
+      "kernels": [
+        3,
+        5,
+        7
+      ],
+      "lstm": 128,
+      "dropout": 0.3,
+      "epochs": 6,
+      "batch": 512,
+      "lr": 0.001
+    },
+    "bert": {
+      "name": "distilbert-base-uncased",
+      "max_len": 128,
+      "epochs": 2,
+      "batch": 64,
+      "lr": 3e-05,
+      "warmup": 0.06,
+      "weight_decay": 0.01,
+      "eval_batch": 512
+    }
+  },
+  "args": {
+    "data": "D:\\job\\pycharm\\URLPhishingDrift\\data\\processed\\jpcert.csv.gz",
+    "out": "D:\\job\\pycharm\\URLPhishingDrift\\results\\e1_e2",
+    "models": [
+      "formal7",
+      "xgb",
+      "cnn",
+      "bert"
+    ],
+    "protocols": [
+      "P2",
+      "P1",
+      "P0"
+    ],
+    "seeds": [
+      3,
+      4
+    ],
+    "include_locked": false,
+    "force": false,
+    "fast": false,
+    "bert_name": null,
+    "max_train": 0
+  },
+  "W0": [
+    "2020Q1",
+    "2020Q2"
+  ],
+  "locked": [
+    "2026Q2",
+    "2026Q3"
+  ]
+}

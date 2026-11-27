@@ -1,0 +1,4 @@
+model,policy,step,task,n_fit,update_sec,gpu_peak_mb,replay_buffer,adv_buffer
+cnn,RACL,1,2020Q3,11941,1.822,2248.8681640625,2500,2500
+cnn,RACL,2,2020Q4,12829,1.929,2251.62158203125,2500,2500
+cnn,RACL,3,2021Q1,11858,1.818,2251.62158203125,2500,2500

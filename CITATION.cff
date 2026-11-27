@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this benchmark or code, please cite the paper below."
+title: "Robustness Forgetting in Continually Updated Phishing URL Detectors"
+authors:
+  - family-names: Vu
+    given-names: Xuan Hanh
+    affiliation: "Faculty of Information Technology, Hanoi Open University"
+    email: hanhvx@hou.edu.vn
+  - family-names: Vo
+    given-names: Ta Hoang
+    affiliation: "Faculty of Information Technology, Thuyloi University"
+  - family-names: Vu
+    given-names: Tuan Hiep
+    affiliation: "Faculty of Information Technology, Thuyloi University"
+year: 2026
+preferred-citation:
+  type: article
+  title: "Robustness Forgetting in Continually Updated Phishing URL Detectors: A Longitudinal Benchmark under Temporal Drift and Problem-Space Attacks"
+  authors:
+    - family-names: Vu
+      given-names: Xuan Hanh
+    - family-names: Vo
+      given-names: Ta Hoang
+    - family-names: Vu
+      given-names: Tuan Hiep
+  journal: "IEEE Access"
+  year: 2026
+  notes: "Under review"

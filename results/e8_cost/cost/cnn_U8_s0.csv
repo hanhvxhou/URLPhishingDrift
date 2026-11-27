@@ -1,0 +1,4 @@
+model,policy,step,task,n_fit,update_sec,gpu_peak_mb,replay_buffer,adv_buffer
+cnn,U8,1,2020Q3,6010,0.642,1727.37841796875,0,0
+cnn,U8,2,2020Q4,6767,0.685,1727.37841796875,0,0
+cnn,U8,3,2021Q1,5925,0.624,1727.37841796875,0,0

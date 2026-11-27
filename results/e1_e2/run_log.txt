@@ -1,0 +1,438 @@
+[18:28:48] nap 395,210 dong tu D:\job\pycharm\URLPhishingDrift\data\processed\jpcert.csv.gz
+[18:28:48] tinh dac trung formal7: (395210, 7) (0s)
+[18:28:57] tinh dac trung lexical: (395210, 40) (9s)
+[18:28:58] == P2 | formal7 | seed 0 | train 5,894 (phish 3,025) val 828
+[18:28:58]   formal7 val AUC=0.7741
+[18:28:58]    xong P2_formal7_s0.csv.gz (0s)
+[18:28:59] == P2 | xgb | seed 0 | train 5,894 (phish 3,025) val 828
+[18:28:59]   xgb best_iter=176 val AUC=0.9735
+[18:29:00]    xong P2_xgb_s0.csv.gz (1s)
+[18:29:00] == P1 | formal7 | seed 0 | train 262,389 (phish 143,458) val 37,830
+[18:29:00]   formal7 val AUC=0.7288
+[18:29:01]    xong P1_formal7_s0.csv.gz (1s)
+[18:29:01] == P1 | xgb | seed 0 | train 262,389 (phish 143,458) val 37,830
+[18:29:06]   xgb best_iter=795 val AUC=0.9478
+[18:29:06]    xong P1_xgb_s0.csv.gz (6s)
+[18:29:06] == P0 | formal7 | seed 0 | train 262,626 (phish 143,547) val 37,517
+[18:29:06]   formal7 val AUC=0.7315
+[18:29:07]    xong P0_formal7_s0.csv.gz (1s)
+[18:29:07] == P0 | xgb | seed 0 | train 262,626 (phish 143,547) val 37,517
+[18:29:12]   xgb best_iter=799 val AUC=0.9513
+[18:29:12]    xong P0_xgb_s0.csv.gz (6s)
+[18:29:13] == P2 | formal7 | seed 1 | train 5,894 (phish 3,025) val 828
+[18:29:13]   formal7 val AUC=0.7741
+[18:29:13]    xong P2_formal7_s1.csv.gz (0s)
+[18:29:13] == P2 | xgb | seed 1 | train 5,894 (phish 3,025) val 828
+[18:29:14]   xgb best_iter=171 val AUC=0.9735
+[18:29:14]    xong P2_xgb_s1.csv.gz (1s)
+[18:29:14] == P1 | formal7 | seed 1 | train 262,389 (phish 143,458) val 37,830
+[18:29:14]   formal7 val AUC=0.7288
+[18:29:15]    xong P1_formal7_s1.csv.gz (1s)
+[18:29:15] == P1 | xgb | seed 1 | train 262,389 (phish 143,458) val 37,830
+[18:29:20]   xgb best_iter=749 val AUC=0.9483
+[18:29:20]    xong P1_xgb_s1.csv.gz (6s)
+[18:29:21] == P0 | formal7 | seed 1 | train 262,626 (phish 143,547) val 37,517
+[18:29:21]   formal7 val AUC=0.7354
+[18:29:21]    xong P0_formal7_s1.csv.gz (1s)
+[18:29:21] == P0 | xgb | seed 1 | train 262,626 (phish 143,547) val 37,517
+[18:29:26]   xgb best_iter=798 val AUC=0.9519
+[18:29:27]    xong P0_xgb_s1.csv.gz (6s)
+[18:29:27] == P2 | formal7 | seed 2 | train 5,894 (phish 3,025) val 828
+[18:29:27]   formal7 val AUC=0.7741
+[18:29:28]    xong P2_formal7_s2.csv.gz (0s)
+[18:29:28] == P2 | xgb | seed 2 | train 5,894 (phish 3,025) val 828
+[18:29:28]   xgb best_iter=161 val AUC=0.9724
+[18:29:28]    xong P2_xgb_s2.csv.gz (1s)
+[18:29:28] == P1 | formal7 | seed 2 | train 262,389 (phish 143,458) val 37,830
+[18:29:28]   formal7 val AUC=0.7288
+[18:29:29]    xong P1_formal7_s2.csv.gz (1s)
+[18:29:29] == P1 | xgb | seed 2 | train 262,389 (phish 143,458) val 37,830
+[18:29:34]   xgb best_iter=798 val AUC=0.9481
+[18:29:34]    xong P1_xgb_s2.csv.gz (5s)
+[18:29:34] == P0 | formal7 | seed 2 | train 262,626 (phish 143,547) val 37,517
+[18:29:34]   formal7 val AUC=0.7312
+[18:29:35]    xong P0_formal7_s2.csv.gz (1s)
+[18:29:35] == P0 | xgb | seed 2 | train 262,626 (phish 143,547) val 37,517
+[18:29:40]   xgb best_iter=798 val AUC=0.9517
+[18:29:41]    xong P0_xgb_s2.csv.gz (6s)
+[18:29:41] HOAN TAT
+[18:29:43] nap 395,210 dong tu D:\job\pycharm\URLPhishingDrift\data\processed\jpcert.csv.gz
+[18:29:44] == P2 | cnn | seed 0 | train 5,894 (phish 3,025) val 828
+[18:29:46]   cnn ep1/6 loss=0.6716 val AUC=0.8065 (1s)
+[18:29:47]   cnn ep2/6 loss=0.5999 val AUC=0.8296 (0s)
+[18:29:47]   cnn ep3/6 loss=0.4249 val AUC=0.8855 (0s)
+[18:29:47]   cnn ep4/6 loss=0.3280 val AUC=0.9165 (0s)
+[18:29:47]   cnn ep5/6 loss=0.2805 val AUC=0.9238 (0s)
+[18:29:47]   cnn ep6/6 loss=0.2580 val AUC=0.9270 (0s)
+[18:29:49]    xong P2_cnn_s0.csv.gz (6s)
+[18:29:49] == P2 | bert | seed 0 | train 5,894 (phish 3,025) val 828
+[18:29:58]   bert ep1/2 loss=0.3424 val AUC=0.9654 (5s)
+[18:30:03]   bert ep2/2 loss=0.1518 val AUC=0.9782 (5s)
+[18:30:22]    xong P2_bert_s0.csv.gz (32s)
+[18:30:22] == P1 | cnn | seed 0 | train 262,389 (phish 143,458) val 37,830
+[18:30:31]   cnn ep1/6 loss=0.3592 val AUC=0.9670 (9s)
+[18:30:41]   cnn ep2/6 loss=0.1938 val AUC=0.9781 (9s)
+[18:30:50]   cnn ep3/6 loss=0.1508 val AUC=0.9808 (9s)
+[18:30:59]   cnn ep4/6 loss=0.1294 val AUC=0.9832 (9s)
+[18:31:08]   cnn ep5/6 loss=0.1138 val AUC=0.9842 (9s)
+[18:31:17]   cnn ep6/6 loss=0.1041 val AUC=0.9844 (9s)
+[18:31:19]    xong P1_cnn_s0.csv.gz (58s)
+[18:31:19] == P1 | bert | seed 0 | train 262,389 (phish 143,458) val 37,830
+[18:32:05]     bert ep1 step 500 loss=0.3076
+[18:32:30]     bert ep1 step 1000 loss=0.2371
+[18:32:55]     bert ep1 step 1500 loss=0.2059
+[18:33:20]     bert ep1 step 2000 loss=0.1873
+[18:33:45]     bert ep1 step 2500 loss=0.1738
+[18:34:10]     bert ep1 step 3000 loss=0.1640
+[18:34:35]     bert ep1 step 3500 loss=0.1568
+[18:35:00]     bert ep1 step 4000 loss=0.1508
+[18:35:12]   bert ep1/2 loss=0.1498 val AUC=0.9864 (212s)
+[18:35:37]     bert ep2 step 500 loss=0.0861
+[18:36:02]     bert ep2 step 1000 loss=0.0868
+[18:36:27]     bert ep2 step 1500 loss=0.0848
+[18:36:52]     bert ep2 step 2000 loss=0.0848
+[18:37:17]     bert ep2 step 2500 loss=0.0848
+[18:37:42]     bert ep2 step 3000 loss=0.0839
+[18:38:06]     bert ep2 step 3500 loss=0.0837
+[18:38:31]     bert ep2 step 4000 loss=0.0834
+[18:38:43]   bert ep2/2 loss=0.0832 val AUC=0.9860 (211s)
+[18:39:12]    xong P1_bert_s0.csv.gz (473s)
+[18:39:12] == P0 | cnn | seed 0 | train 262,626 (phish 143,547) val 37,517
+[18:39:22]   cnn ep1/6 loss=0.3550 val AUC=0.9712 (9s)
+[18:39:31]   cnn ep2/6 loss=0.1899 val AUC=0.9806 (9s)
+[18:39:40]   cnn ep3/6 loss=0.1531 val AUC=0.9855 (9s)
+[18:39:50]   cnn ep4/6 loss=0.1305 val AUC=0.9870 (9s)
+[18:39:59]   cnn ep5/6 loss=0.1149 val AUC=0.9884 (9s)
+[18:40:08]   cnn ep6/6 loss=0.1061 val AUC=0.9889 (9s)
+[18:40:11]    xong P0_cnn_s0.csv.gz (59s)
+[18:40:11] == P0 | bert | seed 0 | train 262,626 (phish 143,547) val 37,517
+[18:40:58]     bert ep1 step 500 loss=0.3106
+[18:41:23]     bert ep1 step 1000 loss=0.2398
+[18:41:48]     bert ep1 step 1500 loss=0.2080
+[18:42:13]     bert ep1 step 2000 loss=0.1886
+[18:42:37]     bert ep1 step 2500 loss=0.1752
+[18:43:02]     bert ep1 step 3000 loss=0.1658
+[18:43:27]     bert ep1 step 3500 loss=0.1586
+[18:43:52]     bert ep1 step 4000 loss=0.1529
+[18:44:04]   bert ep1/2 loss=0.1517 val AUC=0.9915 (212s)
+[18:44:29]     bert ep2 step 500 loss=0.0910
+[18:44:54]     bert ep2 step 1000 loss=0.0895
+[18:45:19]     bert ep2 step 1500 loss=0.0888
+[18:45:44]     bert ep2 step 2000 loss=0.0880
+[18:46:09]     bert ep2 step 2500 loss=0.0876
+[18:46:34]     bert ep2 step 3000 loss=0.0867
+[18:46:59]     bert ep2 step 3500 loss=0.0862
+[18:47:24]     bert ep2 step 4000 loss=0.0857
+[18:47:36]   bert ep2/2 loss=0.0855 val AUC=0.9927 (212s)
+[18:48:04]    xong P0_bert_s0.csv.gz (474s)
+[18:48:05] == P2 | cnn | seed 1 | train 5,894 (phish 3,025) val 828
+[18:48:05]   cnn ep1/6 loss=0.6727 val AUC=0.7954 (0s)
+[18:48:05]   cnn ep2/6 loss=0.6055 val AUC=0.8223 (0s)
+[18:48:05]   cnn ep3/6 loss=0.4407 val AUC=0.8842 (0s)
+[18:48:06]   cnn ep4/6 loss=0.3459 val AUC=0.9141 (0s)
+[18:48:06]   cnn ep5/6 loss=0.2957 val AUC=0.9238 (0s)
+[18:48:06]   cnn ep6/6 loss=0.2743 val AUC=0.9250 (0s)
+[18:48:08]    xong P2_cnn_s1.csv.gz (3s)
+[18:48:08] == P2 | bert | seed 1 | train 5,894 (phish 3,025) val 828
+[18:48:15]   bert ep1/2 loss=0.3516 val AUC=0.9718 (5s)
+[18:48:20]   bert ep2/2 loss=0.1464 val AUC=0.9790 (5s)
+[18:48:39]    xong P2_bert_s1.csv.gz (31s)
+[18:48:39] == P1 | cnn | seed 1 | train 262,389 (phish 143,458) val 37,830
+[18:48:48]   cnn ep1/6 loss=0.3602 val AUC=0.9695 (9s)
+[18:48:58]   cnn ep2/6 loss=0.1885 val AUC=0.9772 (9s)
+[18:49:07]   cnn ep3/6 loss=0.1503 val AUC=0.9814 (9s)
+[18:49:16]   cnn ep4/6 loss=0.1295 val AUC=0.9830 (9s)
+[18:49:25]   cnn ep5/6 loss=0.1133 val AUC=0.9829 (9s)
+[18:49:34]   cnn ep6/6 loss=0.1045 val AUC=0.9836 (9s)
+[18:49:37]    xong P1_cnn_s1.csv.gz (58s)
+[18:49:37] == P1 | bert | seed 1 | train 262,389 (phish 143,458) val 37,830
+[18:50:23]     bert ep1 step 500 loss=0.3037
+[18:50:48]     bert ep1 step 1000 loss=0.2350
+[18:51:13]     bert ep1 step 1500 loss=0.2058
+[18:51:38]     bert ep1 step 2000 loss=0.1862
+[18:52:03]     bert ep1 step 2500 loss=0.1738
+[18:52:28]     bert ep1 step 3000 loss=0.1639
+[18:52:52]     bert ep1 step 3500 loss=0.1572
+[18:53:17]     bert ep1 step 4000 loss=0.1512
+[18:53:30]   bert ep1/2 loss=0.1500 val AUC=0.9864 (212s)
+[18:53:54]     bert ep2 step 500 loss=0.0844
+[18:54:19]     bert ep2 step 1000 loss=0.0873
+[18:54:44]     bert ep2 step 1500 loss=0.0869
+[18:55:09]     bert ep2 step 2000 loss=0.0865
+[18:55:34]     bert ep2 step 2500 loss=0.0861
+[18:55:59]     bert ep2 step 3000 loss=0.0851
+[18:56:24]     bert ep2 step 3500 loss=0.0846
+[18:56:49]     bert ep2 step 4000 loss=0.0841
+[18:57:01]   bert ep2/2 loss=0.0839 val AUC=0.9870 (211s)
+[18:57:29]    xong P1_bert_s1.csv.gz (472s)
+[18:57:29] == P0 | cnn | seed 1 | train 262,626 (phish 143,547) val 37,517
+[18:57:39]   cnn ep1/6 loss=0.3581 val AUC=0.9700 (9s)
+[18:57:48]   cnn ep2/6 loss=0.1883 val AUC=0.9812 (9s)
+[18:57:57]   cnn ep3/6 loss=0.1519 val AUC=0.9849 (9s)
+[18:58:07]   cnn ep4/6 loss=0.1307 val AUC=0.9865 (9s)
+[18:58:16]   cnn ep5/6 loss=0.1147 val AUC=0.9879 (9s)
+[18:58:25]   cnn ep6/6 loss=0.1052 val AUC=0.9884 (9s)
+[18:58:28]    xong P0_cnn_s1.csv.gz (59s)
+[18:58:28] == P0 | bert | seed 1 | train 262,626 (phish 143,547) val 37,517
+[18:59:14]     bert ep1 step 500 loss=0.3060
+[18:59:38]     bert ep1 step 1000 loss=0.2381
+[19:00:03]     bert ep1 step 1500 loss=0.2069
+[19:00:28]     bert ep1 step 2000 loss=0.1881
+[19:00:53]     bert ep1 step 2500 loss=0.1756
+[19:01:18]     bert ep1 step 3000 loss=0.1661
+[19:01:43]     bert ep1 step 3500 loss=0.1591
+[19:02:08]     bert ep1 step 4000 loss=0.1531
+[19:02:20]   bert ep1/2 loss=0.1519 val AUC=0.9911 (212s)
+[19:02:45]     bert ep2 step 500 loss=0.0886
+[19:03:10]     bert ep2 step 1000 loss=0.0889
+[19:03:35]     bert ep2 step 1500 loss=0.0886
+[19:04:00]     bert ep2 step 2000 loss=0.0876
+[19:04:25]     bert ep2 step 2500 loss=0.0865
+[19:04:50]     bert ep2 step 3000 loss=0.0857
+[19:05:14]     bert ep2 step 3500 loss=0.0854
+[19:05:39]     bert ep2 step 4000 loss=0.0847
+[19:05:52]   bert ep2/2 loss=0.0844 val AUC=0.9921 (211s)
+[19:06:20]    xong P0_bert_s1.csv.gz (472s)
+[19:06:20] == P2 | cnn | seed 2 | train 5,894 (phish 3,025) val 828
+[19:06:20]   cnn ep1/6 loss=0.6726 val AUC=0.7920 (0s)
+[19:06:21]   cnn ep2/6 loss=0.5953 val AUC=0.8322 (0s)
+[19:06:21]   cnn ep3/6 loss=0.4217 val AUC=0.8839 (0s)
+[19:06:21]   cnn ep4/6 loss=0.3458 val AUC=0.9039 (0s)
+[19:06:21]   cnn ep5/6 loss=0.3164 val AUC=0.9132 (0s)
+[19:06:22]   cnn ep6/6 loss=0.2849 val AUC=0.9126 (0s)
+[19:06:23]    xong P2_cnn_s2.csv.gz (3s)
+[19:06:23] == P2 | bert | seed 2 | train 5,894 (phish 3,025) val 828
+[19:06:31]   bert ep1/2 loss=0.3535 val AUC=0.9806 (5s)
+[19:06:36]   bert ep2/2 loss=0.1474 val AUC=0.9834 (5s)
+[19:06:54]    xong P2_bert_s2.csv.gz (31s)
+[19:06:54] == P1 | cnn | seed 2 | train 262,389 (phish 143,458) val 37,830
+[19:07:04]   cnn ep1/6 loss=0.3595 val AUC=0.9676 (9s)
+[19:07:13]   cnn ep2/6 loss=0.1896 val AUC=0.9779 (9s)
+[19:07:22]   cnn ep3/6 loss=0.1502 val AUC=0.9813 (9s)
+[19:07:31]   cnn ep4/6 loss=0.1284 val AUC=0.9833 (9s)
+[19:07:41]   cnn ep5/6 loss=0.1132 val AUC=0.9847 (9s)
+[19:07:50]   cnn ep6/6 loss=0.1042 val AUC=0.9846 (9s)
+[19:07:52]    xong P1_cnn_s2.csv.gz (58s)
+[19:07:52] == P1 | bert | seed 2 | train 262,389 (phish 143,458) val 37,830
+[19:08:39]     bert ep1 step 500 loss=0.3032
+[19:09:04]     bert ep1 step 1000 loss=0.2326
+[19:09:29]     bert ep1 step 1500 loss=0.2026
+[19:09:53]     bert ep1 step 2000 loss=0.1861
+[19:10:18]     bert ep1 step 2500 loss=0.1738
+[19:10:43]     bert ep1 step 3000 loss=0.1639
+[19:11:08]     bert ep1 step 3500 loss=0.1566
+[19:11:33]     bert ep1 step 4000 loss=0.1503
+[19:11:45]   bert ep1/2 loss=0.1492 val AUC=0.9856 (212s)
+[19:12:10]     bert ep2 step 500 loss=0.0892
+[19:12:35]     bert ep2 step 1000 loss=0.0844
+[19:13:00]     bert ep2 step 1500 loss=0.0854
+[19:13:25]     bert ep2 step 2000 loss=0.0846
+[19:13:50]     bert ep2 step 2500 loss=0.0846
+[19:14:15]     bert ep2 step 3000 loss=0.0842
+[19:14:40]     bert ep2 step 3500 loss=0.0838
+[19:15:05]     bert ep2 step 4000 loss=0.0830
+[19:15:17]   bert ep2/2 loss=0.0830 val AUC=0.9874 (211s)
+[19:15:45]    xong P1_bert_s2.csv.gz (473s)
+[19:15:45] == P0 | cnn | seed 2 | train 262,626 (phish 143,547) val 37,517
+[19:15:55]   cnn ep1/6 loss=0.3556 val AUC=0.9658 (9s)
+[19:16:04]   cnn ep2/6 loss=0.1934 val AUC=0.9802 (9s)
+[19:16:14]   cnn ep3/6 loss=0.1524 val AUC=0.9845 (9s)
+[19:16:23]   cnn ep4/6 loss=0.1308 val AUC=0.9875 (9s)
+[19:16:32]   cnn ep5/6 loss=0.1148 val AUC=0.9881 (9s)
+[19:16:41]   cnn ep6/6 loss=0.1061 val AUC=0.9884 (9s)
+[19:16:44]    xong P0_cnn_s2.csv.gz (59s)
+[19:16:44] == P0 | bert | seed 2 | train 262,626 (phish 143,547) val 37,517
+[19:17:30]     bert ep1 step 500 loss=0.3078
+[19:17:55]     bert ep1 step 1000 loss=0.2393
+[19:18:20]     bert ep1 step 1500 loss=0.2065
+[19:18:45]     bert ep1 step 2000 loss=0.1872
+[19:19:10]     bert ep1 step 2500 loss=0.1747
+[19:19:35]     bert ep1 step 3000 loss=0.1650
+[19:20:00]     bert ep1 step 3500 loss=0.1577
+[19:20:25]     bert ep1 step 4000 loss=0.1518
+[19:20:37]   bert ep1/2 loss=0.1506 val AUC=0.9917 (212s)
+[19:21:02]     bert ep2 step 500 loss=0.0901
+[19:21:27]     bert ep2 step 1000 loss=0.0886
+[19:21:52]     bert ep2 step 1500 loss=0.0885
+[19:22:17]     bert ep2 step 2000 loss=0.0869
+[19:22:42]     bert ep2 step 2500 loss=0.0861
+[19:23:07]     bert ep2 step 3000 loss=0.0861
+[19:23:32]     bert ep2 step 3500 loss=0.0852
+[19:23:57]     bert ep2 step 4000 loss=0.0848
+[19:24:09]   bert ep2/2 loss=0.0845 val AUC=0.9925 (212s)
+[19:24:37]    xong P0_bert_s2.csv.gz (473s)
+[19:24:37] HOAN TAT
+[19:21:49] nap 395,210 dong tu D:\job\pycharm\URLPhishingDrift\data\processed\jpcert.csv.gz
+[19:21:50] == P2 | formal7 | seed 3 | train 5,894 (phish 3,025) val 828
+[19:21:50]   formal7 val AUC=0.7741
+[19:21:50]    xong P2_formal7_s3.csv.gz (0s)
+[19:21:56] == P2 | xgb | seed 3 | train 5,894 (phish 3,025) val 828
+[19:21:57]   xgb best_iter=121 val AUC=0.9713
+[19:21:57]    xong P2_xgb_s3.csv.gz (1s)
+[19:21:57] == P2 | cnn | seed 3 | train 5,894 (phish 3,025) val 828
+[19:22:00]   cnn ep1/6 loss=0.6725 val AUC=0.8008 (1s)
+[19:22:00]   cnn ep2/6 loss=0.5928 val AUC=0.8265 (0s)
+[19:22:00]   cnn ep3/6 loss=0.4174 val AUC=0.8867 (0s)
+[19:22:01]   cnn ep4/6 loss=0.3502 val AUC=0.9032 (0s)
+[19:22:01]   cnn ep5/6 loss=0.3017 val AUC=0.9151 (0s)
+[19:22:01]   cnn ep6/6 loss=0.2867 val AUC=0.9166 (0s)
+[19:22:03]    xong P2_cnn_s3.csv.gz (6s)
+[19:22:03] == P2 | bert | seed 3 | train 5,894 (phish 3,025) val 828
+[19:22:23]   bert ep1/2 loss=0.3537 val AUC=0.9677 (5s)
+[19:22:28]   bert ep2/2 loss=0.1451 val AUC=0.9811 (5s)
+[19:22:47]    xong P2_bert_s3.csv.gz (44s)
+[19:22:47] == P1 | formal7 | seed 3 | train 262,389 (phish 143,458) val 37,830
+[19:22:47]   formal7 val AUC=0.7288
+[19:22:48]    xong P1_formal7_s3.csv.gz (1s)
+[19:22:48] == P1 | xgb | seed 3 | train 262,389 (phish 143,458) val 37,830
+[19:22:53]   xgb best_iter=798 val AUC=0.9481
+[19:22:53]    xong P1_xgb_s3.csv.gz (6s)
+[19:22:53] == P1 | cnn | seed 3 | train 262,389 (phish 143,458) val 37,830
+[19:23:03]   cnn ep1/6 loss=0.3542 val AUC=0.9694 (9s)
+[19:23:13]   cnn ep2/6 loss=0.1918 val AUC=0.9753 (9s)
+[19:23:22]   cnn ep3/6 loss=0.1475 val AUC=0.9819 (9s)
+[19:23:31]   cnn ep4/6 loss=0.1283 val AUC=0.9831 (9s)
+[19:23:40]   cnn ep5/6 loss=0.1131 val AUC=0.9847 (9s)
+[19:23:50]   cnn ep6/6 loss=0.1037 val AUC=0.9843 (9s)
+[19:23:52]    xong P1_cnn_s3.csv.gz (59s)
+[19:23:52] == P1 | bert | seed 3 | train 262,389 (phish 143,458) val 37,830
+[19:24:40]     bert ep1 step 500 loss=0.3037
+[19:25:06]     bert ep1 step 1000 loss=0.2359
+[19:25:31]     bert ep1 step 1500 loss=0.2060
+[19:25:57]     bert ep1 step 2000 loss=0.1866
+[19:26:23]     bert ep1 step 2500 loss=0.1732
+[19:26:48]     bert ep1 step 3000 loss=0.1634
+[19:27:14]     bert ep1 step 3500 loss=0.1560
+[19:27:39]     bert ep1 step 4000 loss=0.1501
+[19:27:52]   bert ep1/2 loss=0.1490 val AUC=0.9857 (218s)
+[19:28:18]     bert ep2 step 500 loss=0.0872
+[19:28:43]     bert ep2 step 1000 loss=0.0864
+[19:29:09]     bert ep2 step 1500 loss=0.0861
+[19:29:34]     bert ep2 step 2000 loss=0.0856
+[19:30:00]     bert ep2 step 2500 loss=0.0848
+[19:30:25]     bert ep2 step 3000 loss=0.0841
+[19:30:50]     bert ep2 step 3500 loss=0.0836
+[19:31:15]     bert ep2 step 4000 loss=0.0830
+[19:31:27]   bert ep2/2 loss=0.0829 val AUC=0.9868 (215s)
+[19:31:56]    xong P1_bert_s3.csv.gz (484s)
+[19:31:57] == P0 | formal7 | seed 3 | train 262,626 (phish 143,547) val 37,517
+[19:31:57]   formal7 val AUC=0.7360
+[19:31:57]    xong P0_formal7_s3.csv.gz (1s)
+[19:31:57] == P0 | xgb | seed 3 | train 262,626 (phish 143,547) val 37,517
+[19:32:02]   xgb best_iter=796 val AUC=0.9529
+[19:32:03]    xong P0_xgb_s3.csv.gz (6s)
+[19:32:03] == P0 | cnn | seed 3 | train 262,626 (phish 143,547) val 37,517
+[19:32:13]   cnn ep1/6 loss=0.3553 val AUC=0.9716 (10s)
+[19:32:23]   cnn ep2/6 loss=0.1926 val AUC=0.9819 (10s)
+[19:32:33]   cnn ep3/6 loss=0.1505 val AUC=0.9861 (10s)
+[19:32:42]   cnn ep4/6 loss=0.1308 val AUC=0.9878 (10s)
+[19:32:52]   cnn ep5/6 loss=0.1151 val AUC=0.9892 (10s)
+[19:33:01]   cnn ep6/6 loss=0.1065 val AUC=0.9893 (10s)
+[19:33:04]    xong P0_cnn_s3.csv.gz (61s)
+[19:33:04] == P0 | bert | seed 3 | train 262,626 (phish 143,547) val 37,517
+[19:33:52]     bert ep1 step 500 loss=0.3095
+[19:34:18]     bert ep1 step 1000 loss=0.2406
+[19:34:44]     bert ep1 step 1500 loss=0.2099
+[19:35:10]     bert ep1 step 2000 loss=0.1900
+[19:35:36]     bert ep1 step 2500 loss=0.1773
+[19:36:02]     bert ep1 step 3000 loss=0.1673
+[19:36:28]     bert ep1 step 3500 loss=0.1601
+[19:36:54]     bert ep1 step 4000 loss=0.1545
+[19:37:06]   bert ep1/2 loss=0.1535 val AUC=0.9921 (221s)
+[19:37:32]     bert ep2 step 500 loss=0.0909
+[19:37:58]     bert ep2 step 1000 loss=0.0910
+[19:38:24]     bert ep2 step 1500 loss=0.0903
+[19:38:50]     bert ep2 step 2000 loss=0.0885
+[19:39:16]     bert ep2 step 2500 loss=0.0875
+[19:39:41]     bert ep2 step 3000 loss=0.0866
+[19:40:07]     bert ep2 step 3500 loss=0.0861
+[19:40:33]     bert ep2 step 4000 loss=0.0856
+[19:40:46]   bert ep2/2 loss=0.0854 val AUC=0.9929 (220s)
+[19:41:15]    xong P0_bert_s3.csv.gz (491s)
+[19:41:16] == P2 | formal7 | seed 4 | train 5,894 (phish 3,025) val 828
+[19:41:16]   formal7 val AUC=0.7741
+[19:41:16]    xong P2_formal7_s4.csv.gz (0s)
+[19:41:16] == P2 | xgb | seed 4 | train 5,894 (phish 3,025) val 828
+[19:41:17]   xgb best_iter=193 val AUC=0.9716
+[19:41:17]    xong P2_xgb_s4.csv.gz (1s)
+[19:41:17] == P2 | cnn | seed 4 | train 5,894 (phish 3,025) val 828
+[19:41:17]   cnn ep1/6 loss=0.6726 val AUC=0.8152 (0s)
+[19:41:18]   cnn ep2/6 loss=0.6023 val AUC=0.8347 (0s)
+[19:41:18]   cnn ep3/6 loss=0.4458 val AUC=0.8761 (0s)
+[19:41:18]   cnn ep4/6 loss=0.3677 val AUC=0.8970 (0s)
+[19:41:18]   cnn ep5/6 loss=0.3272 val AUC=0.9073 (0s)
+[19:41:19]   cnn ep6/6 loss=0.3081 val AUC=0.9096 (0s)
+[19:41:20]    xong P2_cnn_s4.csv.gz (3s)
+[19:41:20] == P2 | bert | seed 4 | train 5,894 (phish 3,025) val 828
+[19:41:28]   bert ep1/2 loss=0.3473 val AUC=0.9711 (5s)
+[19:41:33]   bert ep2/2 loss=0.1467 val AUC=0.9810 (5s)
+[19:41:53]    xong P2_bert_s4.csv.gz (32s)
+[19:41:53] == P1 | formal7 | seed 4 | train 262,389 (phish 143,458) val 37,830
+[19:41:53]   formal7 val AUC=0.7288
+[19:41:53]    xong P1_formal7_s4.csv.gz (1s)
+[19:41:53] == P1 | xgb | seed 4 | train 262,389 (phish 143,458) val 37,830
+[19:41:58]   xgb best_iter=775 val AUC=0.9481
+[19:41:59]    xong P1_xgb_s4.csv.gz (6s)
+[19:41:59] == P1 | cnn | seed 4 | train 262,389 (phish 143,458) val 37,830
+[19:42:09]   cnn ep1/6 loss=0.3542 val AUC=0.9687 (10s)
+[19:42:19]   cnn ep2/6 loss=0.1903 val AUC=0.9785 (9s)
+[19:42:28]   cnn ep3/6 loss=0.1508 val AUC=0.9823 (9s)
+[19:42:38]   cnn ep4/6 loss=0.1286 val AUC=0.9814 (10s)
+[19:42:47]   cnn ep5/6 loss=0.1127 val AUC=0.9841 (9s)
+[19:42:57]   cnn ep6/6 loss=0.1033 val AUC=0.9840 (9s)
+[19:42:59]    xong P1_cnn_s4.csv.gz (60s)
+[19:42:59] == P1 | bert | seed 4 | train 262,389 (phish 143,458) val 37,830
+[19:43:48]     bert ep1 step 500 loss=0.3044
+[19:44:14]     bert ep1 step 1000 loss=0.2365
+[19:44:40]     bert ep1 step 1500 loss=0.2065
+[19:45:06]     bert ep1 step 2000 loss=0.1864
+[19:45:32]     bert ep1 step 2500 loss=0.1735
+[19:45:57]     bert ep1 step 3000 loss=0.1644
+[19:46:23]     bert ep1 step 3500 loss=0.1567
+[19:46:48]     bert ep1 step 4000 loss=0.1508
+[19:47:00]   bert ep1/2 loss=0.1498 val AUC=0.9860 (218s)
+[19:47:25]     bert ep2 step 500 loss=0.0919
+[19:47:51]     bert ep2 step 1000 loss=0.0899
+[19:48:16]     bert ep2 step 1500 loss=0.0894
+[19:48:41]     bert ep2 step 2000 loss=0.0879
+[19:49:07]     bert ep2 step 2500 loss=0.0864
+[19:49:33]     bert ep2 step 3000 loss=0.0861
+[19:49:59]     bert ep2 step 3500 loss=0.0850
+[19:50:24]     bert ep2 step 4000 loss=0.0838
+[19:50:36]   bert ep2/2 loss=0.0836 val AUC=0.9870 (216s)
+[19:51:04]    xong P1_bert_s4.csv.gz (485s)
+[19:51:04] == P0 | formal7 | seed 4 | train 262,626 (phish 143,547) val 37,517
+[19:51:05]   formal7 val AUC=0.7399
+[19:51:05]    xong P0_formal7_s4.csv.gz (1s)
+[19:51:05] == P0 | xgb | seed 4 | train 262,626 (phish 143,547) val 37,517
+[19:51:10]   xgb best_iter=798 val AUC=0.9534
+[19:51:11]    xong P0_xgb_s4.csv.gz (6s)
+[19:51:11] == P0 | cnn | seed 4 | train 262,626 (phish 143,547) val 37,517
+[19:51:22]   cnn ep1/6 loss=0.3560 val AUC=0.9693 (10s)
+[19:51:31]   cnn ep2/6 loss=0.1909 val AUC=0.9815 (9s)
+[19:51:41]   cnn ep3/6 loss=0.1529 val AUC=0.9857 (10s)
+[19:51:50]   cnn ep4/6 loss=0.1305 val AUC=0.9876 (10s)
+[19:52:00]   cnn ep5/6 loss=0.1138 val AUC=0.9884 (10s)
+[19:52:09]   cnn ep6/6 loss=0.1050 val AUC=0.9887 (9s)
+[19:52:12]    xong P0_cnn_s4.csv.gz (60s)
+[19:52:12] == P0 | bert | seed 4 | train 262,626 (phish 143,547) val 37,517
+[19:52:59]     bert ep1 step 500 loss=0.3067
+[19:53:24]     bert ep1 step 1000 loss=0.2398
+[19:53:50]     bert ep1 step 1500 loss=0.2074
+[19:54:15]     bert ep1 step 2000 loss=0.1891
+[19:54:40]     bert ep1 step 2500 loss=0.1761
+[19:55:05]     bert ep1 step 3000 loss=0.1670
+[19:55:30]     bert ep1 step 3500 loss=0.1593
+[19:55:56]     bert ep1 step 4000 loss=0.1532
+[19:56:09]   bert ep1/2 loss=0.1520 val AUC=0.9915 (215s)
+[19:56:35]     bert ep2 step 500 loss=0.0912
+[19:57:00]     bert ep2 step 1000 loss=0.0894
+[19:57:26]     bert ep2 step 1500 loss=0.0888
+[19:57:51]     bert ep2 step 2000 loss=0.0883
+[19:58:17]     bert ep2 step 2500 loss=0.0873
+[19:58:42]     bert ep2 step 3000 loss=0.0865
+[19:59:07]     bert ep2 step 3500 loss=0.0856
+[19:59:33]     bert ep2 step 4000 loss=0.0851
+[19:59:45]   bert ep2/2 loss=0.0851 val AUC=0.9925 (216s)
+[20:00:14]    xong P0_bert_s4.csv.gz (482s)
+[20:00:14] HOAN TAT
